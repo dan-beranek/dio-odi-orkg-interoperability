@@ -1,0 +1,73 @@
+@prefix this: <https://w3id.org/np/RAtbgPn8JoTDsGGh5x0ibjn3KIeYQH6YjM8I268aAhBSU> .
+@prefix sub: <https://w3id.org/np/RAtbgPn8JoTDsGGh5x0ibjn3KIeYQH6YjM8I268aAhBSU/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix nt: <https://w3id.org/np/o/ntemplate/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix orcid: <https://orcid.org/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix npx: <http://purl.org/nanopub/x/> .
+
+sub:Head {
+  this: a np:Nanopublication;
+    np:hasAssertion sub:assertion;
+    np:hasProvenance sub:provenance;
+    np:hasPublicationInfo sub:pubinfo .
+}
+
+sub:assertion {
+  dct:hasPart rdfs:label "has part" .
+  
+  dct:identifier rdfs:label "identifies this nanopublication" .
+  
+  dct:title rdfs:label "has title" .
+  
+  sub:assertion a nt:PubinfoTemplate;
+    dct:description "Requires a nanopublication title and a self-referential identifier; permits zero or more links to component nanopublications through dct:hasPart.";
+    rdfs:label "DIO/ODI publication metadata";
+    nt:hasStatement sub:st-identifier, sub:st-part, sub:st-title .
+  
+  sub:part a nt:ExternalUriPlaceholder;
+    rdfs:label "URI of a component nanopublication" .
+  
+  sub:st-identifier a rdf:Statement;
+    rdf:object nt:NANOPUB;
+    rdf:predicate dct:identifier;
+    rdf:subject nt:NANOPUB;
+    nt:statementOrder "2" .
+  
+  sub:st-part a rdf:Statement, nt:OptionalStatement, nt:RepeatableStatement;
+    rdf:object sub:part;
+    rdf:predicate dct:hasPart;
+    rdf:subject nt:NANOPUB;
+    nt:statementOrder "3" .
+  
+  sub:st-title a rdf:Statement;
+    rdf:object sub:title;
+    rdf:predicate dct:title;
+    rdf:subject nt:NANOPUB;
+    nt:statementOrder "1" .
+  
+  sub:title a nt:LiteralPlaceholder;
+    rdfs:label "title of the nanopublication" .
+}
+
+sub:provenance {
+  sub:assertion prov:wasAttributedTo orcid:0009-0004-0050-0264 .
+}
+
+sub:pubinfo {
+  this: dct:created "2026-12-20T03:45:56.492+01:00"^^xsd:dateTime;
+    dct:creator orcid:0009-0004-0050-0264;
+    rdfs:label "Pubinfo template: DIO/ODI publication metadata";
+    nt:wasCreatedFromProvenanceTemplate <https://w3id.org/np/RA7lSq6MuK_TIC6JMSHvLtee3lpLoZDOqLJCLXevnrPoU>;
+    nt:wasCreatedFromPubinfoTemplate <https://w3id.org/np/RA-N4_kFxcruvBTlo1yJv29E4SLOXsx5KO_th69PprMrA> .
+  
+  sub:sig npx:hasAlgorithm "RSA";
+    npx:hasPublicKey "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAst3nllSbYoyhQmkZLQUcZLOGPLCsTay0W83tHr9t0HwYtuqR+IlosJmFG0rSYZB3e3NxDQpC3ifiKpiyESIBI2fl/RbSt5Hr1Js/+kqhSwizK5R8ppeF7ZmutnofBjDUZi1ywhvLWZRZhKaoDU4ezHYHuEwoaa51wWkGnv1C30xUnhcK3/+TgXmmny2gc9LLHN2CZFRErD5KHZTB+TyngeKY+B/ni0U7kNoQfkMmRAxh76Z5KQcr3H9lbQgq6T+B58bcBs8Tkd/KJrKPqC8USK1Q2fdz3ZbLni6+whPe+YJa5ID3ok1g9nAmBW6Qk5AhGslUWmstkdk/C8UtyOBoHQIDAQAB";
+    npx:hasSignature "k0OLOgC0GOfMKyG2etmXZQfQ7HIPpNSryIx5U1t7TKcqzdQP3KZOix0ukqKeaCbgTOCFQk67DtFl3LzoJgFjyQfwsBwbJCa4mRVstJeLSmTx6VpcvKqNj9fqUXiKScKpnpiEGH2tlM0C5sYIPKGNvkxEUOZRxk+sVJ/6/ICF3OY9suH+wr+rwzee7qwbJufTXmOjVz60MNuVd30wXgiMugliWiL2FcB6hjTcYqK3DVOxskCG0lSDRNydGxhNtQ9vtXn7EehFY4YJGpbwJ8dy8Ql8b+wzkr26hL1VEB+mDQ/6UBm5o7Ab4l64FKb7UiVE5fvnWJ12Y58hKjgS23xfew==";
+    npx:hasSignatureTarget this:;
+    npx:signedBy orcid:0009-0004-0050-0264 .
+}

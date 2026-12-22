@@ -1,0 +1,4046 @@
+=== 1 / 192 : RAzYLZw1T8UbLQBPSNxgmMzVnS_pB2Wj4tpuwr7P0vwRI ===
+Reading file: C:\DIO\NANO\repair-v6\template-test-RAzYLZw1T8UbLQBPSNxgmMzVnS_pB2Wj4tpuwr7P0vwRI.trig
+Signed and trusty: https://w3id.org/np/RAzYLZw1T8UbLQBPSNxgmMzVnS_pB2Wj4tpuwr7P0vwRI
+LABEL: DIO/ODI generic RDF assertion template
+TYPES:
+- https://w3id.org/np/o/ntemplate/AssertionTemplate
+DESCRIPTION:
+A generic, repeatable RDF triple pattern for DIO/ODI knowledge records. Each assertion triple is represented without changing its subject, predicate, or object. Subjects and predicates are existing IRIs; objects may be IRIs or literals. The template is intentionally neutral about domain classes and predicates so that it can preserve heterogeneous ORKG-derived assertions without inventing ontology equivalences or collapsing record categories.
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 15 (average: 15.0)
+Provenance triples: 1 (average: 1.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 33 (average: 33.0)
+=== 2 / 192 : RAXNq49H0TGO9BHmYYy5NKB4qQgIHPNHKqBGmTc5efBCc ===
+Reading file: C:\DIO\NANO\provenance-template.v7.fetched.trig
+Signed and trusty: https://w3id.org/np/RAXNq49H0TGO9BHmYYy5NKB4qQgIHPNHKqBGmTc5efBCc
+LABEL: DIO/ODI generic provenance template
+TYPES:
+- https://w3id.org/np/o/ntemplate/ProvenanceTemplate
+DESCRIPTION:
+A generic, repeatable RDF triple pattern for the provenance graph of DIO/ODI nanopublications. It preserves source provenance statements as expressed, including their original predicates and objects, rather than flattening, normalizing, or reinterpreting their meaning. Subjects and predicates are IRIs; objects may be IRIs or literals.
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 14 (average: 14.0)
+Provenance triples: 1 (average: 1.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 32 (average: 32.0)
+=== 3 / 192 : RAs78Q2zXzO5jXF6D59S_do6Llbry11e4520ZvGu4npxs ===
+Reading file: C:\DIO\NANO\repair-v6\template-test-RAs78Q2zXzO5jXF6D59S_do6Llbry11e4520ZvGu4npxs.trig
+Signed and trusty: https://w3id.org/np/RAs78Q2zXzO5jXF6D59S_do6Llbry11e4520ZvGu4npxs
+LABEL: DIO/ODI generic provenance template
+TYPES:
+- https://w3id.org/np/o/ntemplate/ProvenanceTemplate
+DESCRIPTION:
+A generic, repeatable RDF triple pattern for DIO/ODI nanopublication provenance. It preserves source provenance statements as expressed and supports explicit prov:wasDerivedFrom links from the local assertion graph to its source statements or source graph. It does not flatten, normalize, or reinterpret source provenance.
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 21 (average: 21.0)
+Provenance triples: 1 (average: 1.0)
+Pubinfo triples: 14 (average: 14.0)
+Total triples: 40 (average: 40.0)
+=== 4 / 192 : RAtbgPn8JoTDsGGh5x0ibjn3KIeYQH6YjM8I268aAhBSU ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\verified-RAtbgPn8JoTDsGGh5x0ibjn3KIeYQH6YjM8I268aAhBSU.trig
+Signed and trusty: https://w3id.org/np/RAtbgPn8JoTDsGGh5x0ibjn3KIeYQH6YjM8I268aAhBSU
+LABEL: Pubinfo template: DIO/ODI publication metadata
+TYPES:
+- https://w3id.org/np/o/ntemplate/PubinfoTemplate
+DESCRIPTION:
+Requires a nanopublication title and a self-referential identifier; permits zero or more links to component nanopublications through dct:hasPart.
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no assertion template.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 30 (average: 30.0)
+Provenance triples: 1 (average: 1.0)
+Pubinfo triples: 10 (average: 10.0)
+Total triples: 45 (average: 45.0)
+=== 5 / 192 : RAMaRtNXM-hTqMHL9wIm1k_c0swG5dMQJruD5vTWHGCfY ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\verified-RAMaRtNXM-hTqMHL9wIm1k_c0swG5dMQJruD5vTWHGCfY.trig
+Signed and trusty: https://w3id.org/np/RAMaRtNXM-hTqMHL9wIm1k_c0swG5dMQJruD5vTWHGCfY
+LABEL: DIO/ODI generic provenance template
+TYPES:
+- https://w3id.org/np/o/ntemplate/ProvenanceTemplate
+DESCRIPTION:
+A generic, repeatable RDF triple pattern for DIO/ODI nanopublication provenance. It preserves source provenance statements as expressed and supports explicit prov:wasDerivedFrom links from the local assertion graph to its source statements or source graph. It does not flatten, normalize, or reinterpret source provenance.
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 30 (average: 30.0)
+Provenance triples: 1 (average: 1.0)
+Pubinfo triples: 14 (average: 14.0)
+Total triples: 49 (average: 49.0)
+=== 6 / 192 : RA_3S77uJz8l8dSLOvVsvBmD20Mq8E2u05TNQHfFY95bE ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA_3S77uJz8l8dSLOvVsvBmD20Mq8E2u05TNQHfFY95bE.trig
+Signed and trusty: https://w3id.org/np/RA_3S77uJz8l8dSLOvVsvBmD20Mq8E2u05TNQHfFY95bE
+LABEL: registry-records: https://bioregistry.io/registry/dio-odi
+TYPES:
+- http://www.w3.org/ns/dcat#CatalogRecord
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 6 (average: 6.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 25 (average: 25.0)
+=== 7 / 192 : RA_6gr8sBwdDJsgtiBRcdm_O0nL4POU02_tCuqUWn5-BQ ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA_6gr8sBwdDJsgtiBRcdm_O0nL4POU02_tCuqUWn5-BQ.trig
+Signed and trusty: https://w3id.org/np/RA_6gr8sBwdDJsgtiBRcdm_O0nL4POU02_tCuqUWn5-BQ
+LABEL: ORKG resource: From Entity Resolution Anomalies to Reconstruction Failure Modes: A Taxonomic Note Following Minimum Viable Digital Identity Optimization (DIO)
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 34 (average: 34.0)
+Provenance triples: 634 (average: 634.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 685 (average: 685.0)
+=== 8 / 192 : RA_6OSpU-kfvtnDDFt7zwRiDK_uKT5YcLVOY1B5k9cOZc ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA_6OSpU-kfvtnDDFt7zwRiDK_uKT5YcLVOY1B5k9cOZc.trig
+Signed and trusty: https://w3id.org/np/RA_6OSpU-kfvtnDDFt7zwRiDK_uKT5YcLVOY1B5k9cOZc
+LABEL: dio-mf-identities: Graph Neural Network Message Passing
+TYPES:
+- https://schema.org/DefinedTerm
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 30 (average: 30.0)
+=== 9 / 192 : RA_Er4m_zWbYyK2Fn0es87ATqrLvAtygBtVV1jycMM6hk ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA_Er4m_zWbYyK2Fn0es87ATqrLvAtygBtVV1jycMM6hk.trig
+Signed and trusty: https://w3id.org/np/RA_Er4m_zWbYyK2Fn0es87ATqrLvAtygBtVV1jycMM6hk
+LABEL: ORKG resource: Daniel Berßnek (2026) Ś DIO/ODI MCP (Version 0.1.1, software release)
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 10 (average: 10.0)
+Provenance triples: 204 (average: 204.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 231 (average: 231.0)
+=== 10 / 192 : RA_Jxp_CvOJW8i-ZDRtv_NTbT_h4pr7UteIA9Tv73UjEo ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA_Jxp_CvOJW8i-ZDRtv_NTbT_h4pr7UteIA9Tv73UjEo.trig
+Signed and trusty: https://w3id.org/np/RA_Jxp_CvOJW8i-ZDRtv_NTbT_h4pr7UteIA9Tv73UjEo
+LABEL: identity-crosswalk: Identity-Preserving Variation
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 31 (average: 31.0)
+=== 11 / 192 : RA_MWVCpStpz2Dnh8jyFbGhvxiSHIBdkvwoTxsO3Sox9M ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA_MWVCpStpz2Dnh8jyFbGhvxiSHIBdkvwoTxsO3Sox9M.trig
+Signed and trusty: https://w3id.org/np/RA_MWVCpStpz2Dnh8jyFbGhvxiSHIBdkvwoTxsO3Sox9M
+LABEL: identity-crosswalk: Identity-Preserving Constraint
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 12 (average: 12.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 32 (average: 32.0)
+=== 12 / 192 : RA_sQjBhFeMEcMttMOEJzfdQZjifkAde4DnFLB2oIRiHI ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA_sQjBhFeMEcMttMOEJzfdQZjifkAde4DnFLB2oIRiHI.trig
+Signed and trusty: https://w3id.org/np/RA_sQjBhFeMEcMttMOEJzfdQZjifkAde4DnFLB2oIRiHI
+LABEL: identity-crosswalk: Split Failure
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 31 (average: 31.0)
+=== 13 / 192 : RA_TdYnDCU00SJPPsWXX9g-CqECdVHAwCXUJF5BkouOak ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA_TdYnDCU00SJPPsWXX9g-CqECdVHAwCXUJF5BkouOak.trig
+Signed and trusty: https://w3id.org/np/RA_TdYnDCU00SJPPsWXX9g-CqECdVHAwCXUJF5BkouOak
+LABEL: identity-crosswalk: Entity Omission
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 31 (average: 31.0)
+=== 14 / 192 : RA_Zr_EqtNz5Iz15Mi1Uk2CEHCajU64XsUYlv7T4MNDzU ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA_Zr_EqtNz5Iz15Mi1Uk2CEHCajU64XsUYlv7T4MNDzU.trig
+Signed and trusty: https://w3id.org/np/RA_Zr_EqtNz5Iz15Mi1Uk2CEHCajU64XsUYlv7T4MNDzU
+LABEL: identity-crosswalk: Temporal Reconstruction Failure
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 31 (average: 31.0)
+=== 15 / 192 : RA0jKi02tkfM44fE__qQHRtmj9YaC1sJMnaRPDPo6U-lE ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA0jKi02tkfM44fE__qQHRtmj9YaC1sJMnaRPDPo6U-lE.trig
+Signed and trusty: https://w3id.org/np/RA0jKi02tkfM44fE__qQHRtmj9YaC1sJMnaRPDPo6U-lE
+LABEL: ORKG resource: Reconstruction
+TYPES:
+- https://orkg.org/predicate/P15001
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 34 (average: 34.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 52 (average: 52.0)
+=== 16 / 192 : RA1D8mun_RCFxAMkMCcE7w7QBeKMkLN5hsYAivmfRCbSg ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA1D8mun_RCFxAMkMCcE7w7QBeKMkLN5hsYAivmfRCbSg.trig
+Signed and trusty: https://w3id.org/np/RA1D8mun_RCFxAMkMCcE7w7QBeKMkLN5hsYAivmfRCbSg
+LABEL: ORKG resource: Semantic Coherence Failure
+TYPES:
+- https://orkg.org/predicate/P231048
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 34 (average: 34.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 52 (average: 52.0)
+=== 17 / 192 : RA1UkN0AsLyQIjGXL25e836fvsrhq7oQDnhqb0zA9Jnp0 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA1UkN0AsLyQIjGXL25e836fvsrhq7oQDnhqb0zA9Jnp0.trig
+Signed and trusty: https://w3id.org/np/RA1UkN0AsLyQIjGXL25e836fvsrhq7oQDnhqb0zA9Jnp0
+LABEL: ORKG resource: Layer Coverage
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 8 (average: 8.0)
+Provenance triples: 163 (average: 163.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 188 (average: 188.0)
+=== 18 / 192 : RA20NcGbNim3koQoeVS3s6Ebj-MLE1STEMe0yGLrBizYo ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA20NcGbNim3koQoeVS3s6Ebj-MLE1STEMe0yGLrBizYo.trig
+Signed and trusty: https://w3id.org/np/RA20NcGbNim3koQoeVS3s6Ebj-MLE1STEMe0yGLrBizYo
+LABEL: identity-crosswalk: DIO Intervention
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 31 (average: 31.0)
+=== 19 / 192 : RA2Dv_Flu8rvFOWmaIwYcpzyudVZHQcBeP1EaeOYUuT4c ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA2Dv_Flu8rvFOWmaIwYcpzyudVZHQcBeP1EaeOYUuT4c.trig
+Signed and trusty: https://w3id.org/np/RA2Dv_Flu8rvFOWmaIwYcpzyudVZHQcBeP1EaeOYUuT4c
+LABEL: ORKG resource: Relationship
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 2 (average: 2.0)
+Provenance triples: 51 (average: 51.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 70 (average: 70.0)
+=== 20 / 192 : RA2fk33PbbIkCOZcL8A1nbsIO-rpATaoPh3u8jHM74UFU ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA2fk33PbbIkCOZcL8A1nbsIO-rpATaoPh3u8jHM74UFU.trig
+Signed and trusty: https://w3id.org/np/RA2fk33PbbIkCOZcL8A1nbsIO-rpATaoPh3u8jHM74UFU
+LABEL: identity-crosswalk: Minimum Viable Digital Identity Optimization
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 15 (average: 15.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 35 (average: 35.0)
+=== 21 / 192 : RA2lCSAFnz0hZs2qcillLdChKffVn7trhzRNQeIFaYT2s ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA2lCSAFnz0hZs2qcillLdChKffVn7trhzRNQeIFaYT2s.trig
+Signed and trusty: https://w3id.org/np/RA2lCSAFnz0hZs2qcillLdChKffVn7trhzRNQeIFaYT2s
+LABEL: dio-mf-identities: Clustering
+TYPES:
+- https://schema.org/DefinedTerm
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 10 (average: 10.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 29 (average: 29.0)
+=== 22 / 192 : RA2SIRsRE21Lj9EGv1RrC5IcU5D9eROtCIyNwz_730XtY ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA2SIRsRE21Lj9EGv1RrC5IcU5D9eROtCIyNwz_730XtY.trig
+Signed and trusty: https://w3id.org/np/RA2SIRsRE21Lj9EGv1RrC5IcU5D9eROtCIyNwz_730XtY
+LABEL: ORKG resource: DIO Intervention
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 4 (average: 4.0)
+Provenance triples: 87 (average: 87.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 108 (average: 108.0)
+=== 23 / 192 : RA2Y-mgh605GpUl6ivkdnbpKEw-mtbC0JIts9EFfUmkVM ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA2Y-mgh605GpUl6ivkdnbpKEw-mtbC0JIts9EFfUmkVM.trig
+Signed and trusty: https://w3id.org/np/RA2Y-mgh605GpUl6ivkdnbpKEw-mtbC0JIts9EFfUmkVM
+LABEL: ORKG resource: Essential Vector
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 3 (average: 3.0)
+Provenance triples: 69 (average: 69.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 89 (average: 89.0)
+=== 24 / 192 : RA3nBQR3BbvPtJQT59uwaEw-ElTOtq_dnk1afK4F1z0Wo ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA3nBQR3BbvPtJQT59uwaEw-ElTOtq_dnk1afK4F1z0Wo.trig
+Signed and trusty: https://w3id.org/np/RA3nBQR3BbvPtJQT59uwaEw-ElTOtq_dnk1afK4F1z0Wo
+LABEL: identity-crosswalk: DIO Problem
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 31 (average: 31.0)
+=== 25 / 192 : RA3XBItS5Oenzj-2PzNRSTBdbGa4ANWXkIgElHAADBM8w ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA3XBItS5Oenzj-2PzNRSTBdbGa4ANWXkIgElHAADBM8w.trig
+Signed and trusty: https://w3id.org/np/RA3XBItS5Oenzj-2PzNRSTBdbGa4ANWXkIgElHAADBM8w
+LABEL: ORKG resource: Nearest-Neighbor Search / HNSW
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 4 (average: 4.0)
+Provenance triples: 70 (average: 70.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 91 (average: 91.0)
+=== 26 / 192 : RA49XkWbvfSkp9SR5KfujyK8cAZjGuKd-a-ZP_Sv1O4zU ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA49XkWbvfSkp9SR5KfujyK8cAZjGuKd-a-ZP_Sv1O4zU.trig
+Signed and trusty: https://w3id.org/np/RA49XkWbvfSkp9SR5KfujyK8cAZjGuKd-a-ZP_Sv1O4zU
+LABEL: ORKG resource: analysis
+TYPES:
+- https://orkg.org/predicate/P1005
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 34 (average: 34.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 52 (average: 52.0)
+=== 27 / 192 : RA4KzW97K48EYCt_NwmwE6tgM3URHQfBDn0Ks2OLwHRxg ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA4KzW97K48EYCt_NwmwE6tgM3URHQfBDn0Ks2OLwHRxg.trig
+Signed and trusty: https://w3id.org/np/RA4KzW97K48EYCt_NwmwE6tgM3URHQfBDn0Ks2OLwHRxg
+LABEL: identity-crosswalk: Reconstruction Failure Mode
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 16 (average: 16.0)
+Provenance triples: 4 (average: 4.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 37 (average: 37.0)
+=== 28 / 192 : RA4raB0kk1cIYb8rirHIocFubKlF3WrJvDFrw7dV6CF9k ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA4raB0kk1cIYb8rirHIocFubKlF3WrJvDFrw7dV6CF9k.trig
+Signed and trusty: https://w3id.org/np/RA4raB0kk1cIYb8rirHIocFubKlF3WrJvDFrw7dV6CF9k
+LABEL: dio-mf-identities: Eigenvector Centrality
+TYPES:
+- https://schema.org/DefinedTerm
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 10 (average: 10.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 29 (average: 29.0)
+=== 29 / 192 : RA5aIhIFXOpCv5MVXFuY_LwVgAAkLWiZKv52R0EzqhRu4 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA5aIhIFXOpCv5MVXFuY_LwVgAAkLWiZKv52R0EzqhRu4.trig
+Signed and trusty: https://w3id.org/np/RA5aIhIFXOpCv5MVXFuY_LwVgAAkLWiZKv52R0EzqhRu4
+LABEL: dio-mf-identities: Entity Retrieval Quality
+TYPES:
+- https://method.danielberanek.cz/dio-mf/#MetricSpecification
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 25 (average: 25.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 44 (average: 44.0)
+=== 30 / 192 : RA5aTaEHasIhTruDcWDR3_SAx3VqJmC2RCy9Uxj31lrSg ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA5aTaEHasIhTruDcWDR3_SAx3VqJmC2RCy9Uxj31lrSg.trig
+Signed and trusty: https://w3id.org/np/RA5aTaEHasIhTruDcWDR3_SAx3VqJmC2RCy9Uxj31lrSg
+LABEL: identity-crosswalk: Identity Collapse
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 4 (average: 4.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 32 (average: 32.0)
+=== 31 / 192 : RA6Mlj2YKfo9Rhqy6xjiKjMeUvmfsIF2nJyByCon-Uv0Q ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA6Mlj2YKfo9Rhqy6xjiKjMeUvmfsIF2nJyByCon-Uv0Q.trig
+Signed and trusty: https://w3id.org/np/RA6Mlj2YKfo9Rhqy6xjiKjMeUvmfsIF2nJyByCon-Uv0Q
+LABEL: ORKG resource: Cross-Layer Consistency
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 10 (average: 10.0)
+Provenance triples: 199 (average: 199.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 226 (average: 226.0)
+=== 32 / 192 : RA6YBFCuVKnridBmykWkX4R4ePxlskrBK9-VNbtoeyJVo ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA6YBFCuVKnridBmykWkX4R4ePxlskrBK9-VNbtoeyJVo.trig
+Signed and trusty: https://w3id.org/np/RA6YBFCuVKnridBmykWkX4R4ePxlskrBK9-VNbtoeyJVo
+LABEL: identity-crosswalk: Temporal Discontinuity
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 14 (average: 14.0)
+Provenance triples: 5 (average: 5.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 36 (average: 36.0)
+=== 33 / 192 : RA7j9NaXjZtqYRPgYihoV0tkQoTbQ1cnObSbQ9mtaBryY ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA7j9NaXjZtqYRPgYihoV0tkQoTbQ1cnObSbQ9mtaBryY.trig
+Signed and trusty: https://w3id.org/np/RA7j9NaXjZtqYRPgYihoV0tkQoTbQ1cnObSbQ9mtaBryY
+LABEL: dio-mf-identities: Cosine Similarity
+TYPES:
+- https://schema.org/DefinedTerm
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 10 (average: 10.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 29 (average: 29.0)
+=== 34 / 192 : RA7YurW4thEGTIvxTM-nOUePJo4p7tZFkCQjVnQVmlfI4 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA7YurW4thEGTIvxTM-nOUePJo4p7tZFkCQjVnQVmlfI4.trig
+Signed and trusty: https://w3id.org/np/RA7YurW4thEGTIvxTM-nOUePJo4p7tZFkCQjVnQVmlfI4
+LABEL: dio-mf-identities: Shannon Entropy
+TYPES:
+- https://schema.org/DefinedTerm
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 10 (average: 10.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 29 (average: 29.0)
+=== 35 / 192 : RA8XEueOllFTKRJWpUzoxf-OGNchf9uqhM0XUP_lLmwV4 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA8XEueOllFTKRJWpUzoxf-OGNchf9uqhM0XUP_lLmwV4.trig
+Signed and trusty: https://w3id.org/np/RA8XEueOllFTKRJWpUzoxf-OGNchf9uqhM0XUP_lLmwV4
+LABEL: ORKG resource: Entity Substitution
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 3 (average: 3.0)
+Provenance triples: 68 (average: 68.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 88 (average: 88.0)
+=== 36 / 192 : RA9aylpnU1l_BCzcrttdvLMZcHgcts6hvaG55oH49nEFs ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA9aylpnU1l_BCzcrttdvLMZcHgcts6hvaG55oH49nEFs.trig
+Signed and trusty: https://w3id.org/np/RA9aylpnU1l_BCzcrttdvLMZcHgcts6hvaG55oH49nEFs
+LABEL: dio-mf-identities: Nearest-Neighbor Search / HNSW
+TYPES:
+- https://schema.org/DefinedTerm
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 30 (average: 30.0)
+=== 37 / 192 : RA9bBkvAFvSYa1AiOnriLkdKWsODUAw3EWhyoyApHGY4o ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA9bBkvAFvSYa1AiOnriLkdKWsODUAw3EWhyoyApHGY4o.trig
+Signed and trusty: https://w3id.org/np/RA9bBkvAFvSYa1AiOnriLkdKWsODUAw3EWhyoyApHGY4o
+LABEL: ORKG resource: Cosine similarity
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 3 (average: 3.0)
+Provenance triples: 53 (average: 53.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 73 (average: 73.0)
+=== 38 / 192 : RA9U4Ee1rZAIVk0YaXBKBiP0Qmdrgs9soxk5vMHNXcVlg ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA9U4Ee1rZAIVk0YaXBKBiP0Qmdrgs9soxk5vMHNXcVlg.trig
+Signed and trusty: https://w3id.org/np/RA9U4Ee1rZAIVk0YaXBKBiP0Qmdrgs9soxk5vMHNXcVlg
+LABEL: identity-crosswalk: Semantic Field
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 12 (average: 12.0)
+Provenance triples: 4 (average: 4.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 33 (average: 33.0)
+=== 39 / 192 : RAA7_HoKSEYzo7EkcCgfuANaI6lXaDuxHy-AE-PTy4dbY ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAA7_HoKSEYzo7EkcCgfuANaI6lXaDuxHy-AE-PTy4dbY.trig
+Signed and trusty: https://w3id.org/np/RAA7_HoKSEYzo7EkcCgfuANaI6lXaDuxHy-AE-PTy4dbY
+LABEL: identity-crosswalk: Relationship
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 12 (average: 12.0)
+Provenance triples: 4 (average: 4.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 33 (average: 33.0)
+=== 40 / 192 : RAAHNrTb2jfSHW0GJg_G49HlwvRtEXmdgR0JKBvsA19G4 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAAHNrTb2jfSHW0GJg_G49HlwvRtEXmdgR0JKBvsA19G4.trig
+Signed and trusty: https://w3id.org/np/RAAHNrTb2jfSHW0GJg_G49HlwvRtEXmdgR0JKBvsA19G4
+LABEL: dio-mf-identities: Neighborhood Message Coherence
+TYPES:
+- https://method.danielberanek.cz/dio-mf/#MetricSpecification
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 27 (average: 27.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 46 (average: 46.0)
+=== 41 / 192 : RAAKGPkQId_w08AOg0J1VDqLuBjdejEEbo-baxK0ST5Hw ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAAKGPkQId_w08AOg0J1VDqLuBjdejEEbo-baxK0ST5Hw.trig
+Signed and trusty: https://w3id.org/np/RAAKGPkQId_w08AOg0J1VDqLuBjdejEEbo-baxK0ST5Hw
+LABEL: identity-crosswalk: Entity Substitution
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 12 (average: 12.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 32 (average: 32.0)
+=== 42 / 192 : RAaLv5csnEDChhg7cZRjvNa00Ktd5hjzpC8JiRDpZB-Ts ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAaLv5csnEDChhg7cZRjvNa00Ktd5hjzpC8JiRDpZB-Ts.trig
+Signed and trusty: https://w3id.org/np/RAaLv5csnEDChhg7cZRjvNa00Ktd5hjzpC8JiRDpZB-Ts
+LABEL: ORKG resource: DIO Measurement Methodology (DIO-MF), version 0.1.0
+TYPES:
+- https://orkg.org/predicate/P232000
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 12 (average: 12.0)
+Provenance triples: 231 (average: 231.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 260 (average: 260.0)
+=== 43 / 192 : RAAvc_GjUar-UDJloVIEaXdyduOD33zW1DneG91jcl4JQ ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAAvc_GjUar-UDJloVIEaXdyduOD33zW1DneG91jcl4JQ.trig
+Signed and trusty: https://w3id.org/np/RAAvc_GjUar-UDJloVIEaXdyduOD33zW1DneG91jcl4JQ
+LABEL: ORKG resource: description
+TYPES:
+- https://orkg.org/predicate/METHOD
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 35 (average: 35.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 53 (average: 53.0)
+=== 44 / 192 : RAa-ypyP0gzJgElreH0jrZNRt33HaH1XXczx6NylZ16CY ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAa-ypyP0gzJgElreH0jrZNRt33HaH1XXczx6NylZ16CY.trig
+Signed and trusty: https://w3id.org/np/RAa-ypyP0gzJgElreH0jrZNRt33HaH1XXczx6NylZ16CY
+LABEL: dio-mf-identities: Disambiguation Entropy
+TYPES:
+- https://method.danielberanek.cz/dio-mf/#MetricSpecification
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 21 (average: 21.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 40 (average: 40.0)
+=== 45 / 192 : RAb1FVaV6_-sSiYPtvNzhd_JDEDIdmuDMMFtxHp6QXBL0 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAb1FVaV6_-sSiYPtvNzhd_JDEDIdmuDMMFtxHp6QXBL0.trig
+Signed and trusty: https://w3id.org/np/RAb1FVaV6_-sSiYPtvNzhd_JDEDIdmuDMMFtxHp6QXBL0
+LABEL: dio-mf-identities: Invariance Coefficient
+TYPES:
+- https://method.danielberanek.cz/dio-mf/#MetricSpecification
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 25 (average: 25.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 44 (average: 44.0)
+=== 46 / 192 : RAb416LYQ-qiVLmEBBVESmw9MR9ly4zwOfJgLoW3Ue1UI ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAb416LYQ-qiVLmEBBVESmw9MR9ly4zwOfJgLoW3Ue1UI.trig
+Signed and trusty: https://w3id.org/np/RAb416LYQ-qiVLmEBBVESmw9MR9ly4zwOfJgLoW3Ue1UI
+LABEL: ORKG resource: description
+TYPES:
+- https://orkg.org/predicate/METHOD
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 35 (average: 35.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 53 (average: 53.0)
+=== 47 / 192 : RAb5b8cbLFDPU4urZVsDv1EUiW-FfygLpxf3ZRhd8RX1w ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAb5b8cbLFDPU4urZVsDv1EUiW-FfygLpxf3ZRhd8RX1w.trig
+Signed and trusty: https://w3id.org/np/RAb5b8cbLFDPU4urZVsDv1EUiW-FfygLpxf3ZRhd8RX1w
+LABEL: ORKG resource: Graph Density
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 4 (average: 4.0)
+Provenance triples: 70 (average: 70.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 91 (average: 91.0)
+=== 48 / 192 : RAb7GCtGendCVfwt6d4vyb9mldyaNgGFmdpVzIn4UTOsQ ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAb7GCtGendCVfwt6d4vyb9mldyaNgGFmdpVzIn4UTOsQ.trig
+Signed and trusty: https://w3id.org/np/RAb7GCtGendCVfwt6d4vyb9mldyaNgGFmdpVzIn4UTOsQ
+LABEL: ORKG resource: Semantic Coherence Index
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 8 (average: 8.0)
+Provenance triples: 163 (average: 163.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 188 (average: 188.0)
+=== 49 / 192 : RABEw2jMh0gA661H643aghhMz_tB8Uh8aSBH3ivgDn_Ak ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RABEw2jMh0gA661H643aghhMz_tB8Uh8aSBH3ivgDn_Ak.trig
+Signed and trusty: https://w3id.org/np/RABEw2jMh0gA661H643aghhMz_tB8Uh8aSBH3ivgDn_Ak
+LABEL: ORKG resource: Contextual Displacement
+TYPES:
+- https://orkg.org/predicate/P24009
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 26 (average: 26.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 44 (average: 44.0)
+=== 50 / 192 : RA-bFuXh25iUBncBjckvI3RAVuEIFZBbNxAJ3yWpl6KGI ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA-bFuXh25iUBncBjckvI3RAVuEIFZBbNxAJ3yWpl6KGI.trig
+Signed and trusty: https://w3id.org/np/RA-bFuXh25iUBncBjckvI3RAVuEIFZBbNxAJ3yWpl6KGI
+LABEL: identity-crosswalk: Contextual Adequacy Failure
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 10 (average: 10.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 30 (average: 30.0)
+=== 51 / 192 : RABl2zAR8qYKGU4gbtXvfyzjzgsIaJHmR7_tmbZFAbJHU ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RABl2zAR8qYKGU4gbtXvfyzjzgsIaJHmR7_tmbZFAbJHU.trig
+Signed and trusty: https://w3id.org/np/RABl2zAR8qYKGU4gbtXvfyzjzgsIaJHmR7_tmbZFAbJHU
+LABEL: ORKG resource: Entity Omission
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 2 (average: 2.0)
+Provenance triples: 43 (average: 43.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 62 (average: 62.0)
+=== 52 / 192 : RABqZqkJnrldVbUmc5wgB8Jv0b9A1jmrVHeAYV5X-xCwo ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RABqZqkJnrldVbUmc5wgB8Jv0b9A1jmrVHeAYV5X-xCwo.trig
+Signed and trusty: https://w3id.org/np/RABqZqkJnrldVbUmc5wgB8Jv0b9A1jmrVHeAYV5X-xCwo
+LABEL: ORKG resource: Digital Identity Optimization (DIO) as an entity-based visibility framework
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 2 (average: 2.0)
+Provenance triples: 51 (average: 51.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 70 (average: 70.0)
+=== 53 / 192 : RAbTMnwFo-ljU_sRNqUePjZrxGNw-R6ebdI3ibByjRkqs ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAbTMnwFo-ljU_sRNqUePjZrxGNw-R6ebdI3ibByjRkqs.trig
+Signed and trusty: https://w3id.org/np/RAbTMnwFo-ljU_sRNqUePjZrxGNw-R6ebdI3ibByjRkqs
+LABEL: ORKG resource: Trust
+TYPES:
+- https://orkg.org/predicate/P24009
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 26 (average: 26.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 44 (average: 44.0)
+=== 54 / 192 : RAbXV9hoDyFrlELPq1VWnxwuvrFggwqeuyHbHautVzyYY ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAbXV9hoDyFrlELPq1VWnxwuvrFggwqeuyHbHautVzyYY.trig
+Signed and trusty: https://w3id.org/np/RAbXV9hoDyFrlELPq1VWnxwuvrFggwqeuyHbHautVzyYY
+LABEL: dio-mf-identities: Personalized PageRank
+TYPES:
+- https://schema.org/DefinedTerm
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 10 (average: 10.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 29 (average: 29.0)
+=== 55 / 192 : RABZZjhKJvxyylUqJhkyGw_mIHJqM3shIdm3LwXNFtgTM ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RABZZjhKJvxyylUqJhkyGw_mIHJqM3shIdm3LwXNFtgTM.trig
+Signed and trusty: https://w3id.org/np/RABZZjhKJvxyylUqJhkyGw_mIHJqM3shIdm3LwXNFtgTM
+LABEL: dio-mf-identities: uses method
+TYPES:
+- http://www.w3.org/2002/07/owl#ObjectProperty
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 5 (average: 5.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 24 (average: 24.0)
+=== 56 / 192 : RAcd8thT1jHYzIbYdErIHxvagvtTUezHCdH_fxZk4fXbM ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAcd8thT1jHYzIbYdErIHxvagvtTUezHCdH_fxZk4fXbM.trig
+Signed and trusty: https://w3id.org/np/RAcd8thT1jHYzIbYdErIHxvagvtTUezHCdH_fxZk4fXbM
+LABEL: dio-mf-identities: Layer Coverage
+TYPES:
+- https://method.danielberanek.cz/dio-mf/#MetricSpecification
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 21 (average: 21.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 40 (average: 40.0)
+=== 57 / 192 : RACk_fbAdck_wh40uhpNxv7Kvi8-62Y_zDBer3-GYik1A ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RACk_fbAdck_wh40uhpNxv7Kvi8-62Y_zDBer3-GYik1A.trig
+Signed and trusty: https://w3id.org/np/RACk_fbAdck_wh40uhpNxv7Kvi8-62Y_zDBer3-GYik1A
+LABEL: identity-crosswalk: Reconstruction Mechanism
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 13 (average: 13.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 33 (average: 33.0)
+=== 58 / 192 : RAcohc1LFxfI1Mg7GJE7TgEFhgfw_PSPHnub4vLGt_3K8 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAcohc1LFxfI1Mg7GJE7TgEFhgfw_PSPHnub4vLGt_3K8.trig
+Signed and trusty: https://w3id.org/np/RAcohc1LFxfI1Mg7GJE7TgEFhgfw_PSPHnub4vLGt_3K8
+LABEL: ORKG resource: Contribution 1
+TYPES:
+- https://orkg.org/predicate/METHOD
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 34 (average: 34.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 52 (average: 52.0)
+=== 59 / 192 : RACoKYnYDet1LAymnpNrfxXbKTpEoh2bvIQtWwoVBgqBo ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RACoKYnYDet1LAymnpNrfxXbKTpEoh2bvIQtWwoVBgqBo.trig
+Signed and trusty: https://w3id.org/np/RACoKYnYDet1LAymnpNrfxXbKTpEoh2bvIQtWwoVBgqBo
+LABEL: ORKG resource: Daniel Berßnek (2026) Ś DIO/ODI Reference Model (Version 0.9.0, software release)
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 21 (average: 21.0)
+Provenance triples: 422 (average: 422.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 460 (average: 460.0)
+=== 60 / 192 : RAcV6QmGXBvY-P9bA4z2vL2DW6dISzXHKx7c-4YRqFuq4 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAcV6QmGXBvY-P9bA4z2vL2DW6dISzXHKx7c-4YRqFuq4.trig
+Signed and trusty: https://w3id.org/np/RAcV6QmGXBvY-P9bA4z2vL2DW6dISzXHKx7c-4YRqFuq4
+LABEL: ORKG resource: Berßnek (2026) Ś DIO and ODI Manifesto: Nodal Point of Language Projections
+TYPES:
+- https://orkg.org/predicate/P15001
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 33 (average: 33.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 51 (average: 51.0)
+=== 61 / 192 : RACXSqwSQ5eJOyUncx_epc1yiSy0pGnnPvEcxv_HvIfpE ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RACXSqwSQ5eJOyUncx_epc1yiSy0pGnnPvEcxv_HvIfpE.trig
+Signed and trusty: https://w3id.org/np/RACXSqwSQ5eJOyUncx_epc1yiSy0pGnnPvEcxv_HvIfpE
+LABEL: identity-crosswalk: Representation
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 9 (average: 9.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 29 (average: 29.0)
+=== 62 / 192 : RADHO2f3ImxKkO1iQSLm5nDcoeOyHHNCeFt_SoBroiH0k ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RADHO2f3ImxKkO1iQSLm5nDcoeOyHHNCeFt_SoBroiH0k.trig
+Signed and trusty: https://w3id.org/np/RADHO2f3ImxKkO1iQSLm5nDcoeOyHHNCeFt_SoBroiH0k
+LABEL: dio-mf-identities: Semantic Coherence Index
+TYPES:
+- https://method.danielberanek.cz/dio-mf/#MetricSpecification
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 21 (average: 21.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 40 (average: 40.0)
+=== 63 / 192 : RADmw4_eHSHUy4BAgdMAxtE_bBUsRzzFgimLSGxLnjqhI ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RADmw4_eHSHUy4BAgdMAxtE_bBUsRzzFgimLSGxLnjqhI.trig
+Signed and trusty: https://w3id.org/np/RADmw4_eHSHUy4BAgdMAxtE_bBUsRzzFgimLSGxLnjqhI
+LABEL: ORKG resource: analysis
+TYPES:
+- https://orkg.org/predicate/P1005
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 34 (average: 34.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 52 (average: 52.0)
+=== 64 / 192 : RADqf_-KVNNFVrGRFTfuX_fL1bITwRBrJUpEEvF1k-yqM ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RADqf_-KVNNFVrGRFTfuX_fL1bITwRBrJUpEEvF1k-yqM.trig
+Signed and trusty: https://w3id.org/np/RADqf_-KVNNFVrGRFTfuX_fL1bITwRBrJUpEEvF1k-yqM
+LABEL: ORKG resource: Semantic Robustness
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 2 (average: 2.0)
+Provenance triples: 51 (average: 51.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 70 (average: 70.0)
+=== 65 / 192 : RADsPekurGXyiEfDyGwfXsRj6ajEeXzO2tYlSYoRWLnY8 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RADsPekurGXyiEfDyGwfXsRj6ajEeXzO2tYlSYoRWLnY8.trig
+Signed and trusty: https://w3id.org/np/RADsPekurGXyiEfDyGwfXsRj6ajEeXzO2tYlSYoRWLnY8
+LABEL: ORKG resource: Temporal Reconstruction Failure
+TYPES:
+- https://orkg.org/predicate/P231048
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 2 (average: 2.0)
+Provenance triples: 52 (average: 52.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 71 (average: 71.0)
+=== 66 / 192 : RAdtY5xH91MHkRGEhjz6QmMLmfomo7kWGEImyGjyjxw-M ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAdtY5xH91MHkRGEhjz6QmMLmfomo7kWGEImyGjyjxw-M.trig
+Signed and trusty: https://w3id.org/np/RAdtY5xH91MHkRGEhjz6QmMLmfomo7kWGEImyGjyjxw-M
+LABEL: ORKG resource: How can entities be identified and reconstructed reliably across heterogeneous data sources, financial contexts, languages, time, and semantic environments when ambiguity, siloed representations, temporal change, and incomplete or conflicting context can distort identity?
+TYPES:
+- https://orkg.org/predicate/P15001
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 34 (average: 34.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 52 (average: 52.0)
+=== 67 / 192 : RAE8gvoYPuP-DmFc9Ru8rHnXLTBWduv3rAYppMbnWQ7Nw ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAE8gvoYPuP-DmFc9Ru8rHnXLTBWduv3rAYppMbnWQ7Nw.trig
+Signed and trusty: https://w3id.org/np/RAE8gvoYPuP-DmFc9Ru8rHnXLTBWduv3rAYppMbnWQ7Nw
+LABEL: ORKG resource: Ontology of Digital Identity
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 3 (average: 3.0)
+Provenance triples: 68 (average: 68.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 88 (average: 88.0)
+=== 68 / 192 : RAE9IS3MwP_y1-RDDZAIt2Dl9tHMfDnNIg7Tfi0QpsKE0 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAE9IS3MwP_y1-RDDZAIt2Dl9tHMfDnNIg7Tfi0QpsKE0.trig
+Signed and trusty: https://w3id.org/np/RAE9IS3MwP_y1-RDDZAIt2Dl9tHMfDnNIg7Tfi0QpsKE0
+LABEL: ORKG resource: Neighborhood Message Coherence
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 217 (average: 217.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 245 (average: 245.0)
+=== 69 / 192 : RAeBLc7O5Ou1bD5kXtAcDpyoEr8Vgp4KNVWy6fQBxD8fc ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAeBLc7O5Ou1bD5kXtAcDpyoEr8Vgp4KNVWy6fQBxD8fc.trig
+Signed and trusty: https://w3id.org/np/RAeBLc7O5Ou1bD5kXtAcDpyoEr8Vgp4KNVWy6fQBxD8fc
+LABEL: dio-mf-identities: Cross-Layer Consistency
+TYPES:
+- https://method.danielberanek.cz/dio-mf/#MetricSpecification
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 25 (average: 25.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 44 (average: 44.0)
+=== 70 / 192 : RAedErUxZSzUF9x_k9Z-9oWzU4jINd2GdEy6wORgKKTVw ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAedErUxZSzUF9x_k9Z-9oWzU4jINd2GdEy6wORgKKTVw.trig
+Signed and trusty: https://w3id.org/np/RAedErUxZSzUF9x_k9Z-9oWzU4jINd2GdEy6wORgKKTVw
+LABEL: dio-mf-identities: has metric specification
+TYPES:
+- http://www.w3.org/2002/07/owl#ObjectProperty
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 5 (average: 5.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 24 (average: 24.0)
+=== 71 / 192 : RAErzRLR6cQ4HGqjOukLduha55LLC4-xGKGyuOO5lx-w8 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAErzRLR6cQ4HGqjOukLduha55LLC4-xGKGyuOO5lx-w8.trig
+Signed and trusty: https://w3id.org/np/RAErzRLR6cQ4HGqjOukLduha55LLC4-xGKGyuOO5lx-w8
+LABEL: ORKG resource: Reconstruction Capture
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 3 (average: 3.0)
+Provenance triples: 68 (average: 68.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 88 (average: 88.0)
+=== 72 / 192 : RAexhaZU2TLvnBdSmd8bxIN_UEwuCn3TNGsexQvYY4-Io ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAexhaZU2TLvnBdSmd8bxIN_UEwuCn3TNGsexQvYY4-Io.trig
+Signed and trusty: https://w3id.org/np/RAexhaZU2TLvnBdSmd8bxIN_UEwuCn3TNGsexQvYY4-Io
+LABEL: ORKG resource: Commit-Boundary Authorization Guardrail
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 2 (average: 2.0)
+Provenance triples: 51 (average: 51.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 70 (average: 70.0)
+=== 73 / 192 : RAFegJ9SonrvmKx4jjp7NQ-40gYAtWjsV-4L5SXy9-JWg ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAFegJ9SonrvmKx4jjp7NQ-40gYAtWjsV-4L5SXy9-JWg.trig
+Signed and trusty: https://w3id.org/np/RAFegJ9SonrvmKx4jjp7NQ-40gYAtWjsV-4L5SXy9-JWg
+LABEL: ORKG resource: description
+TYPES:
+- https://orkg.org/predicate/METHOD
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 35 (average: 35.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 53 (average: 53.0)
+=== 74 / 192 : RAFF71OHaCfcPHCrCHC2ekD9Yk8NJ8CDvOUSXzJ08xtB4 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAFF71OHaCfcPHCrCHC2ekD9Yk8NJ8CDvOUSXzJ08xtB4.trig
+Signed and trusty: https://w3id.org/np/RAFF71OHaCfcPHCrCHC2ekD9Yk8NJ8CDvOUSXzJ08xtB4
+LABEL: ORKG resource: Semantic Fragmentation
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 2 (average: 2.0)
+Provenance triples: 51 (average: 51.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 70 (average: 70.0)
+=== 75 / 192 : RAFILeL-5bA6FLFwbtx4rpLkfvLny987hQvILgzSNIOgo ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAFILeL-5bA6FLFwbtx4rpLkfvLny987hQvILgzSNIOgo.trig
+Signed and trusty: https://w3id.org/np/RAFILeL-5bA6FLFwbtx4rpLkfvLny987hQvILgzSNIOgo
+LABEL: ORKG resource: Eigenvector centrality measurements
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 3 (average: 3.0)
+Provenance triples: 53 (average: 53.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 73 (average: 73.0)
+=== 76 / 192 : RAfpSshcK-ShakoTYIotxThp1TxFjcuTBy-cb1-52_wlg ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAfpSshcK-ShakoTYIotxThp1TxFjcuTBy-cb1-52_wlg.trig
+Signed and trusty: https://w3id.org/np/RAfpSshcK-ShakoTYIotxThp1TxFjcuTBy-cb1-52_wlg
+LABEL: identity-crosswalk: Entity
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 9 (average: 9.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 29 (average: 29.0)
+=== 77 / 192 : RAfvv8UiznhKlZUjBnyrQN_GLSwZ9bvu21dlTEzN8Ruuk ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAfvv8UiznhKlZUjBnyrQN_GLSwZ9bvu21dlTEzN8Ruuk.trig
+Signed and trusty: https://w3id.org/np/RAfvv8UiznhKlZUjBnyrQN_GLSwZ9bvu21dlTEzN8Ruuk
+LABEL: ORKG resource: Berßnek (2026) Ś DIO/ODI Reference Model (Version 0.5.0, software release)
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 7 (average: 7.0)
+Provenance triples: 150 (average: 150.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 174 (average: 174.0)
+=== 78 / 192 : RAFW9Jvv3BBRf623bG8NtA26Guc70YnPv-3AGGFWy5HYc ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAFW9Jvv3BBRf623bG8NtA26Guc70YnPv-3AGGFWy5HYc.trig
+Signed and trusty: https://w3id.org/np/RAFW9Jvv3BBRf623bG8NtA26Guc70YnPv-3AGGFWy5HYc
+LABEL: ORKG resource: Neighborhood Message Entropy
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 10 (average: 10.0)
+Provenance triples: 199 (average: 199.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 226 (average: 226.0)
+=== 79 / 192 : RAfX66CRzHR_GqzDy8hkWQ55VMIZYNHHn8gx-y4ZLN7u4 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAfX66CRzHR_GqzDy8hkWQ55VMIZYNHHn8gx-y4ZLN7u4.trig
+Signed and trusty: https://w3id.org/np/RAfX66CRzHR_GqzDy8hkWQ55VMIZYNHHn8gx-y4ZLN7u4
+LABEL: dio-mf-identities: Attention-Weight Extraction
+TYPES:
+- https://schema.org/DefinedTerm
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 30 (average: 30.0)
+=== 80 / 192 : RAg2BKLW2eSVO75Pipz86llRmBE8ZBXshZJdsNkvbRMGI ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAg2BKLW2eSVO75Pipz86llRmBE8ZBXshZJdsNkvbRMGI.trig
+Signed and trusty: https://w3id.org/np/RAg2BKLW2eSVO75Pipz86llRmBE8ZBXshZJdsNkvbRMGI
+LABEL: dio-mf-identities: Sensitivity Analysis
+TYPES:
+- https://schema.org/DefinedTerm
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 10 (average: 10.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 29 (average: 29.0)
+=== 81 / 192 : RAGgkcOVzn0eXGFJe9_JdSCRpSMn8dJFji72d2X-3zV18 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAGgkcOVzn0eXGFJe9_JdSCRpSMn8dJFji72d2X-3zV18.trig
+Signed and trusty: https://w3id.org/np/RAGgkcOVzn0eXGFJe9_JdSCRpSMn8dJFji72d2X-3zV18
+LABEL: ORKG resource: Distributed Digital Representational State
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 2 (average: 2.0)
+Provenance triples: 51 (average: 51.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 70 (average: 70.0)
+=== 82 / 192 : RAgpunqohD5a7rTKl2UYMkzu7If-jNStzO9ZQunZgUVGs ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAgpunqohD5a7rTKl2UYMkzu7If-jNStzO9ZQunZgUVGs.trig
+Signed and trusty: https://w3id.org/np/RAgpunqohD5a7rTKl2UYMkzu7If-jNStzO9ZQunZgUVGs
+LABEL: ORKG resource: description
+TYPES:
+- https://orkg.org/predicate/METHOD
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 35 (average: 35.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 53 (average: 53.0)
+=== 83 / 192 : RAgr6CYvpuAlAlW5g_PI9a3nPDAYpjDGna4fKFI8IGC64 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAgr6CYvpuAlAlW5g_PI9a3nPDAYpjDGna4fKFI8IGC64.trig
+Signed and trusty: https://w3id.org/np/RAgr6CYvpuAlAlW5g_PI9a3nPDAYpjDGna4fKFI8IGC64
+LABEL: identity-crosswalk: Contextual Displacement
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 4 (average: 4.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 32 (average: 32.0)
+=== 84 / 192 : RAHL89ykb-p-cN4OL9v4vq3PXo0ctf8uLP_6VDDWsE0yE ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAHL89ykb-p-cN4OL9v4vq3PXo0ctf8uLP_6VDDWsE0yE.trig
+Signed and trusty: https://w3id.org/np/RAHL89ykb-p-cN4OL9v4vq3PXo0ctf8uLP_6VDDWsE0yE
+LABEL: ORKG resource: Semantic Vulnerability
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 2 (average: 2.0)
+Provenance triples: 43 (average: 43.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 62 (average: 62.0)
+=== 85 / 192 : RAhSPMeNUqUw3xsvuWjDy4acqjJCXJlZ9J93HRuVqDuSU ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAhSPMeNUqUw3xsvuWjDy4acqjJCXJlZ9J93HRuVqDuSU.trig
+Signed and trusty: https://w3id.org/np/RAhSPMeNUqUw3xsvuWjDy4acqjJCXJlZ9J93HRuVqDuSU
+LABEL: identity-crosswalk: Observer
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 31 (average: 31.0)
+=== 86 / 192 : RAI2wN7bPL1JX9dhj20-cBRKv2Bzugraxrl1FqXGGLzg8 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAI2wN7bPL1JX9dhj20-cBRKv2Bzugraxrl1FqXGGLzg8.trig
+Signed and trusty: https://w3id.org/np/RAI2wN7bPL1JX9dhj20-cBRKv2Bzugraxrl1FqXGGLzg8
+LABEL: ORKG resource: Entity Resolution Crisis in Heterogeneous AI Environments
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 3 (average: 3.0)
+Provenance triples: 76 (average: 76.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 96 (average: 96.0)
+=== 87 / 192 : RAICezWeHGmG1NIan7uLRagZlArPQJ4ZVCfhW94R2b7qs ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAICezWeHGmG1NIan7uLRagZlArPQJ4ZVCfhW94R2b7qs.trig
+Signed and trusty: https://w3id.org/np/RAICezWeHGmG1NIan7uLRagZlArPQJ4ZVCfhW94R2b7qs
+LABEL: ORKG resource: Attention-Weight Extraction
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 4 (average: 4.0)
+Provenance triples: 70 (average: 70.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 91 (average: 91.0)
+=== 88 / 192 : RA-iEpsPSN6d-86OaYKoKr6EuHMyfI1oMHHP1SrWl53So ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA-iEpsPSN6d-86OaYKoKr6EuHMyfI1oMHHP1SrWl53So.trig
+Signed and trusty: https://w3id.org/np/RA-iEpsPSN6d-86OaYKoKr6EuHMyfI1oMHHP1SrWl53So
+LABEL: identity-crosswalk: Trust
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 12 (average: 12.0)
+Provenance triples: 4 (average: 4.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 33 (average: 33.0)
+=== 89 / 192 : RAIYlONbdV67FBXDJpliP2l1Kbhp5m5kSwjvbbwd7miSk ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAIYlONbdV67FBXDJpliP2l1Kbhp5m5kSwjvbbwd7miSk.trig
+Signed and trusty: https://w3id.org/np/RAIYlONbdV67FBXDJpliP2l1Kbhp5m5kSwjvbbwd7miSk
+LABEL: ORKG resource: clustering
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 3 (average: 3.0)
+Provenance triples: 53 (average: 53.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 73 (average: 73.0)
+=== 90 / 192 : RAJ6QsqBewKqFzciZOCMfq5TknpLLHntNNMlVbZ0_319A ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAJ6QsqBewKqFzciZOCMfq5TknpLLHntNNMlVbZ0_319A.trig
+Signed and trusty: https://w3id.org/np/RAJ6QsqBewKqFzciZOCMfq5TknpLLHntNNMlVbZ0_319A
+LABEL: ORKG resource: Temporal Misalignment
+TYPES:
+- https://orkg.org/predicate/P24009
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 26 (average: 26.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 44 (average: 44.0)
+=== 91 / 192 : RAjAcbQ1gezCGbj57yaZN4rwAhSaSdh09VI9Xsa9wrFyg ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAjAcbQ1gezCGbj57yaZN4rwAhSaSdh09VI9Xsa9wrFyg.trig
+Signed and trusty: https://w3id.org/np/RAjAcbQ1gezCGbj57yaZN4rwAhSaSdh09VI9Xsa9wrFyg
+LABEL: ORKG resource: Euclidean Distance (Vector Space)
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 4 (average: 4.0)
+Provenance triples: 70 (average: 70.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 91 (average: 91.0)
+=== 92 / 192 : RAjafECLz4rApgiPwJWTjofOD6z1nZe1f6ze3B8vAVMCI ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAjafECLz4rApgiPwJWTjofOD6z1nZe1f6ze3B8vAVMCI.trig
+Signed and trusty: https://w3id.org/np/RAjafECLz4rApgiPwJWTjofOD6z1nZe1f6ze3B8vAVMCI
+LABEL: ORKG resource: Semantic Field
+TYPES:
+- https://orkg.org/predicate/P24009
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 26 (average: 26.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 44 (average: 44.0)
+=== 93 / 192 : RAjbBdcCgReZl7zzH1CFBIKmrp0vWEvJTXj45oehxFBKY ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAjbBdcCgReZl7zzH1CFBIKmrp0vWEvJTXj45oehxFBKY.trig
+Signed and trusty: https://w3id.org/np/RAjbBdcCgReZl7zzH1CFBIKmrp0vWEvJTXj45oehxFBKY
+LABEL: registry-records: https://terminology.tib.eu/ts/ontologies/dioodi?lang=en
+TYPES:
+- http://www.w3.org/ns/dcat#CatalogRecord
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 6 (average: 6.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 25 (average: 25.0)
+=== 94 / 192 : RAjBhxH7zO3GxFVNz2RyDpQ_kor2ZwcA2y5uNrqAni7Hs ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAjBhxH7zO3GxFVNz2RyDpQ_kor2ZwcA2y5uNrqAni7Hs.trig
+Signed and trusty: https://w3id.org/np/RAjBhxH7zO3GxFVNz2RyDpQ_kor2ZwcA2y5uNrqAni7Hs
+LABEL: ORKG resource: Minimum Viable Digital Identity Optimization (DIO): From Adversarial Reduction to the Semantic Field Dynamics of Digital Identity
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 55 (average: 55.0)
+Provenance triples: 1009 (average: 1009.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 1081 (average: 1081.0)
+=== 95 / 192 : RAJNk9Adel5ZL_obnhLDGkY-qG4hNbaf-hXYSUVdXYCXk ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAJNk9Adel5ZL_obnhLDGkY-qG4hNbaf-hXYSUVdXYCXk.trig
+Signed and trusty: https://w3id.org/np/RAJNk9Adel5ZL_obnhLDGkY-qG4hNbaf-hXYSUVdXYCXk
+LABEL: registry-records: https://fairsharing.org/9470/
+TYPES:
+- http://www.w3.org/ns/dcat#CatalogRecord
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 6 (average: 6.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 25 (average: 25.0)
+=== 96 / 192 : RAjU8NQkNkZzj1gFmMWMeQYUNQ-ra1htCS0AY9i_ZqLRk ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAjU8NQkNkZzj1gFmMWMeQYUNQ-ra1htCS0AY9i_ZqLRk.trig
+Signed and trusty: https://w3id.org/np/RAjU8NQkNkZzj1gFmMWMeQYUNQ-ra1htCS0AY9i_ZqLRk
+LABEL: ORKG resource: Personal Knowledge Graph 
+TYPES:
+- https://orkg.org/predicate/P43159
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 32 (average: 32.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 50 (average: 50.0)
+=== 97 / 192 : RAK9rbT2gKUDSBZJh-A8lBqyDXK-W_OzDwa3t1ZcUuzIs ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAK9rbT2gKUDSBZJh-A8lBqyDXK-W_OzDwa3t1ZcUuzIs.trig
+Signed and trusty: https://w3id.org/np/RAK9rbT2gKUDSBZJh-A8lBqyDXK-W_OzDwa3t1ZcUuzIs
+LABEL: ORKG resource: Ingredient amount calculation
+TYPES:
+- https://orkg.org/predicate/METHOD
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 34 (average: 34.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 52 (average: 52.0)
+=== 98 / 192 : RAkEDrfskeaKHb1aVTJoc3vJtGBwpfZtr5uY4FUNBXcIA ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAkEDrfskeaKHb1aVTJoc3vJtGBwpfZtr5uY4FUNBXcIA.trig
+Signed and trusty: https://w3id.org/np/RAkEDrfskeaKHb1aVTJoc3vJtGBwpfZtr5uY4FUNBXcIA
+LABEL: ORKG resource: Digital Identity Optimization (DIO)
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 3 (average: 3.0)
+Provenance triples: 68 (average: 68.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 88 (average: 88.0)
+=== 99 / 192 : RAkGkS11L6N98dfXfozXq1WEEN1Jr_GjxIfMJ8ij_P56Q ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAkGkS11L6N98dfXfozXq1WEEN1Jr_GjxIfMJ8ij_P56Q.trig
+Signed and trusty: https://w3id.org/np/RAkGkS11L6N98dfXfozXq1WEEN1Jr_GjxIfMJ8ij_P56Q
+LABEL: ORKG resource: scope note
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 2 (average: 2.0)
+Provenance triples: 42 (average: 42.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 61 (average: 61.0)
+=== 100 / 192 : RAkHP_allZHO4pCNstp_1wbeACkxd1bqoew9hrI8m9Sds ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAkHP_allZHO4pCNstp_1wbeACkxd1bqoew9hrI8m9Sds.trig
+Signed and trusty: https://w3id.org/np/RAkHP_allZHO4pCNstp_1wbeACkxd1bqoew9hrI8m9Sds
+LABEL: dio-mf-identities: Attention Binding Indicator
+TYPES:
+- https://method.danielberanek.cz/dio-mf/#MetricSpecification
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 21 (average: 21.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 40 (average: 40.0)
+=== 101 / 192 : RAkIB_omKqnMztZT7KqWvovucbR2E7Z0XtpurFl1I15GU ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAkIB_omKqnMztZT7KqWvovucbR2E7Z0XtpurFl1I15GU.trig
+Signed and trusty: https://w3id.org/np/RAkIB_omKqnMztZT7KqWvovucbR2E7Z0XtpurFl1I15GU
+LABEL: dio-mf-identities: has specification status
+TYPES:
+- http://www.w3.org/2002/07/owl#DatatypeProperty
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 5 (average: 5.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 24 (average: 24.0)
+=== 102 / 192 : RAKtNTSG92Rf31COvsNFbQRK_tQIskvn4e25WP6HE6KG0 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAKtNTSG92Rf31COvsNFbQRK_tQIskvn4e25WP6HE6KG0.trig
+Signed and trusty: https://w3id.org/np/RAKtNTSG92Rf31COvsNFbQRK_tQIskvn4e25WP6HE6KG0
+LABEL: ORKG resource: DIO/ODI MCP (concept DOI)
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 208 (average: 208.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 236 (average: 236.0)
+=== 103 / 192 : RAlGrG_ep2Ei2ErSW09UP2oH2pDvk7sUtukc7jOF_RGlU ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAlGrG_ep2Ei2ErSW09UP2oH2pDvk7sUtukc7jOF_RGlU.trig
+Signed and trusty: https://w3id.org/np/RAlGrG_ep2Ei2ErSW09UP2oH2pDvk7sUtukc7jOF_RGlU
+LABEL: ORKG resource: MVDIO: Adversarial Reduction and Semantic Field Dynamics
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 3 (average: 3.0)
+Provenance triples: 76 (average: 76.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 96 (average: 96.0)
+=== 104 / 192 : RAllCytqAF2w-P0VrO-to98iEWDe09pWTb8lTDta9D37M ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAllCytqAF2w-P0VrO-to98iEWDe09pWTb8lTDta9D37M.trig
+Signed and trusty: https://w3id.org/np/RAllCytqAF2w-P0VrO-to98iEWDe09pWTb8lTDta9D37M
+LABEL: ORKG resource: Identity-Preserving Constraints
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 3 (average: 3.0)
+Provenance triples: 68 (average: 68.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 88 (average: 88.0)
+=== 105 / 192 : RALVhHvwh1eJVqW3Tv-E08bcHh1b7s3fWsKsvyhYFA1ao ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RALVhHvwh1eJVqW3Tv-E08bcHh1b7s3fWsKsvyhYFA1ao.trig
+Signed and trusty: https://w3id.org/np/RALVhHvwh1eJVqW3Tv-E08bcHh1b7s3fWsKsvyhYFA1ao
+LABEL: ORKG resource: Split Failure
+TYPES:
+- https://orkg.org/predicate/P24009
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 26 (average: 26.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 44 (average: 44.0)
+=== 106 / 192 : RAlWYAg7g0sekcIWU9xttsAOSd9hHsQje6nPHAHqJragk ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAlWYAg7g0sekcIWU9xttsAOSd9hHsQje6nPHAHqJragk.trig
+Signed and trusty: https://w3id.org/np/RAlWYAg7g0sekcIWU9xttsAOSd9hHsQje6nPHAHqJragk
+LABEL: identity-crosswalk: Entity Resolution Anomaly
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 10 (average: 10.0)
+Provenance triples: 4 (average: 4.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 31 (average: 31.0)
+=== 107 / 192 : RAM_othxOMWCUdEl0Rr391cE6NVPkcp8eLh6wGM_MVzNQ ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAM_othxOMWCUdEl0Rr391cE6NVPkcp8eLh6wGM_MVzNQ.trig
+Signed and trusty: https://w3id.org/np/RAM_othxOMWCUdEl0Rr391cE6NVPkcp8eLh6wGM_MVzNQ
+LABEL: ORKG resource: Observation Domain
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 2 (average: 2.0)
+Provenance triples: 51 (average: 51.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 70 (average: 70.0)
+=== 108 / 192 : RAmi34osFdke8yfO5_priRYcdgN76FJcI0ziITGlf2WUc ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAmi34osFdke8yfO5_priRYcdgN76FJcI0ziITGlf2WUc.trig
+Signed and trusty: https://w3id.org/np/RAmi34osFdke8yfO5_priRYcdgN76FJcI0ziITGlf2WUc
+LABEL: ORKG resource: Referential Reconstruction Failure
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 5 (average: 5.0)
+Provenance triples: 105 (average: 105.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 127 (average: 127.0)
+=== 109 / 192 : RAMN_VR0aqjZwQfWqsqGZbuHrlCb3DUtU3NAt1qBzrzro ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAMN_VR0aqjZwQfWqsqGZbuHrlCb3DUtU3NAt1qBzrzro.trig
+Signed and trusty: https://w3id.org/np/RAMN_VR0aqjZwQfWqsqGZbuHrlCb3DUtU3NAt1qBzrzro
+LABEL: ORKG resource: description
+TYPES:
+- https://orkg.org/predicate/METHOD
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 35 (average: 35.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 53 (average: 53.0)
+=== 110 / 192 : RA-MnbtZE8LMvD2Deff3LrEpobq098Ty4o_bNSjlte8mQ ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA-MnbtZE8LMvD2Deff3LrEpobq098Ty4o_bNSjlte8mQ.trig
+Signed and trusty: https://w3id.org/np/RA-MnbtZE8LMvD2Deff3LrEpobq098Ty4o_bNSjlte8mQ
+LABEL: ORKG resource: How can entity-resolution anomalies be organized into a non-exclusive, multi-level diagnostic taxonomy of referential, semantic, temporal, and contextual reconstruction failures while distinguishing realized failures from susceptibility to destabilization?
+TYPES:
+- https://orkg.org/predicate/P15001
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 34 (average: 34.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 52 (average: 52.0)
+=== 111 / 192 : RAMPog_fZIWGN2XL1o3AcnqjAXzHFx1PDu3frliRYfXZU ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAMPog_fZIWGN2XL1o3AcnqjAXzHFx1PDu3frliRYfXZU.trig
+Signed and trusty: https://w3id.org/np/RAMPog_fZIWGN2XL1o3AcnqjAXzHFx1PDu3frliRYfXZU
+LABEL: identity-crosswalk: Essential Vector
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 4 (average: 4.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 32 (average: 32.0)
+=== 112 / 192 : RAmQv3tGpIO5EZmZ8TV9PT65dqVHXd6d6fX4WmHija0q4 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAmQv3tGpIO5EZmZ8TV9PT65dqVHXd6d6fX4WmHija0q4.trig
+Signed and trusty: https://w3id.org/np/RAmQv3tGpIO5EZmZ8TV9PT65dqVHXd6d6fX4WmHija0q4
+LABEL: ORKG resource: history note
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 2 (average: 2.0)
+Provenance triples: 42 (average: 42.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 61 (average: 61.0)
+=== 113 / 192 : RAMT6ubCKIWn6p6i8yMRxUY8nKKYUOlDYKk8K5yl1k30Y ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAMT6ubCKIWn6p6i8yMRxUY8nKKYUOlDYKk8K5yl1k30Y.trig
+Signed and trusty: https://w3id.org/np/RAMT6ubCKIWn6p6i8yMRxUY8nKKYUOlDYKk8K5yl1k30Y
+LABEL: identity-crosswalk: Ontology of Digital Identity
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 13 (average: 13.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 33 (average: 33.0)
+=== 114 / 192 : RAn645wX6qpWBioaBHBK-vFPvDNnoXaWQUs2IZIZeCg7s ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAn645wX6qpWBioaBHBK-vFPvDNnoXaWQUs2IZIZeCg7s.trig
+Signed and trusty: https://w3id.org/np/RAn645wX6qpWBioaBHBK-vFPvDNnoXaWQUs2IZIZeCg7s
+LABEL: dio-mf-identities: Personalized PageRank Reachability
+TYPES:
+- https://method.danielberanek.cz/dio-mf/#MetricSpecification
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 23 (average: 23.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 42 (average: 42.0)
+=== 115 / 192 : RAnEjmwmKFyDQ62uq33NZ2NylUzjMfTtHKlaaO5ZmiE7s ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAnEjmwmKFyDQ62uq33NZ2NylUzjMfTtHKlaaO5ZmiE7s.trig
+Signed and trusty: https://w3id.org/np/RAnEjmwmKFyDQ62uq33NZ2NylUzjMfTtHKlaaO5ZmiE7s
+LABEL: identity-crosswalk: Semantic Coherence Failure
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 10 (average: 10.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 30 (average: 30.0)
+=== 116 / 192 : RANierqqJbgTqDVsZA1HR15XJ57WF_RvCWOfgmmBL38rc ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RANierqqJbgTqDVsZA1HR15XJ57WF_RvCWOfgmmBL38rc.trig
+Signed and trusty: https://w3id.org/np/RANierqqJbgTqDVsZA1HR15XJ57WF_RvCWOfgmmBL38rc
+LABEL: ORKG resource: Disambiguation Entropy
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 8 (average: 8.0)
+Provenance triples: 163 (average: 163.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 188 (average: 188.0)
+=== 117 / 192 : RAnJtdmFRfkJqkpCwXLBgx-inTxfAnVZMjhUVCV10j7lk ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAnJtdmFRfkJqkpCwXLBgx-inTxfAnVZMjhUVCV10j7lk.trig
+Signed and trusty: https://w3id.org/np/RAnJtdmFRfkJqkpCwXLBgx-inTxfAnVZMjhUVCV10j7lk
+LABEL: ORKG resource: Daniel Berßnek (2026) Ś DIO/ODI MCP (Version 0.1.6, software release)
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 229 (average: 229.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 257 (average: 257.0)
+=== 118 / 192 : RANjU3-3DHwDLUQ8J2l0BA8DjqE9YWxVoTBqE8AndySww ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RANjU3-3DHwDLUQ8J2l0BA8DjqE9YWxVoTBqE8AndySww.trig
+Signed and trusty: https://w3id.org/np/RANjU3-3DHwDLUQ8J2l0BA8DjqE9YWxVoTBqE8AndySww
+LABEL: ORKG resource: Reconstruction Failure Mode
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 7 (average: 7.0)
+Provenance triples: 147 (average: 147.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 171 (average: 171.0)
+=== 119 / 192 : RANRwS55ngjv7QuOfhVvcJMSee1rlS-bCC8zRsR5PH9Rw ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RANRwS55ngjv7QuOfhVvcJMSee1rlS-bCC8zRsR5PH9Rw.trig
+Signed and trusty: https://w3id.org/np/RANRwS55ngjv7QuOfhVvcJMSee1rlS-bCC8zRsR5PH9Rw
+LABEL: dio-mf-identities: Graph Authority Score
+TYPES:
+- https://method.danielberanek.cz/dio-mf/#MetricSpecification
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 25 (average: 25.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 44 (average: 44.0)
+=== 120 / 192 : RANXQKMwHho-OXQk_lpyFy0bZbUlxaumxyUQtQmL6YKt0 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RANXQKMwHho-OXQk_lpyFy0bZbUlxaumxyUQtQmL6YKt0.trig
+Signed and trusty: https://w3id.org/np/RANXQKMwHho-OXQk_lpyFy0bZbUlxaumxyUQtQmL6YKt0
+LABEL: ORKG resource: Attention Binding Indicator
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 8 (average: 8.0)
+Provenance triples: 173 (average: 173.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 198 (average: 198.0)
+=== 121 / 192 : RAO4Sn0kG6L4x7FZVKZ30VZhQbxDYeGtvk5Qou6DSkIXQ ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAO4Sn0kG6L4x7FZVKZ30VZhQbxDYeGtvk5Qou6DSkIXQ.trig
+Signed and trusty: https://w3id.org/np/RAO4Sn0kG6L4x7FZVKZ30VZhQbxDYeGtvk5Qou6DSkIXQ
+LABEL: ORKG resource: Reconstruction Mechanism
+TYPES:
+- https://orkg.org/predicate/P24009
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 26 (average: 26.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 44 (average: 44.0)
+=== 122 / 192 : RAoFh0pc5lZoHJITPr6-t3BfjkkXKC3EiWS2iOTugVe60 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAoFh0pc5lZoHJITPr6-t3BfjkkXKC3EiWS2iOTugVe60.trig
+Signed and trusty: https://w3id.org/np/RAoFh0pc5lZoHJITPr6-t3BfjkkXKC3EiWS2iOTugVe60
+LABEL: registry-records: https://bartoc.org/en/node/21188
+TYPES:
+- http://www.w3.org/ns/dcat#CatalogRecord
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 6 (average: 6.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 25 (average: 25.0)
+=== 123 / 192 : RA-OfNU6TZFYednaCDnB2i-V2YH4Z3xyAFJQNIvYIrxuQ ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA-OfNU6TZFYednaCDnB2i-V2YH4Z3xyAFJQNIvYIrxuQ.trig
+Signed and trusty: https://w3id.org/np/RA-OfNU6TZFYednaCDnB2i-V2YH4Z3xyAFJQNIvYIrxuQ
+LABEL: identity-crosswalk: Semantic Vulnerability
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 14 (average: 14.0)
+Provenance triples: 5 (average: 5.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 36 (average: 36.0)
+=== 124 / 192 : RAog7n5JlBE-MiJpE6U0NIsaMJa-ji6W-ifGhqmRpYTqs ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAog7n5JlBE-MiJpE6U0NIsaMJa-ji6W-ifGhqmRpYTqs.trig
+Signed and trusty: https://w3id.org/np/RAog7n5JlBE-MiJpE6U0NIsaMJa-ji6W-ifGhqmRpYTqs
+LABEL: ORKG resource: Referential Continuity
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 2 (average: 2.0)
+Provenance triples: 51 (average: 51.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 70 (average: 70.0)
+=== 125 / 192 : RAoSp2hI6vq-l_jVAXuLris9z370ygO5sNWs_VOtNVwII ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAoSp2hI6vq-l_jVAXuLris9z370ygO5sNWs_VOtNVwII.trig
+Signed and trusty: https://w3id.org/np/RAoSp2hI6vq-l_jVAXuLris9z370ygO5sNWs_VOtNVwII
+LABEL: identity-crosswalk: Semantic Connectome
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 19 (average: 19.0)
+Provenance triples: 4 (average: 4.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 40 (average: 40.0)
+=== 126 / 192 : RAP8SS3JvE9-ESK2debk0sAkVGN3qepSGrPvN7rwSXyk8 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAP8SS3JvE9-ESK2debk0sAkVGN3qepSGrPvN7rwSXyk8.trig
+Signed and trusty: https://w3id.org/np/RAP8SS3JvE9-ESK2debk0sAkVGN3qepSGrPvN7rwSXyk8
+LABEL: dio-mf-identities: https://method.danielberanek.cz/dio-mf/
+TYPES:
+- http://www.w3.org/2002/07/owl#Ontology
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 4 (average: 4.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 23 (average: 23.0)
+=== 127 / 192 : RApez9r9NrVHQrGBLjjvnhI3mdcyTcK-5pnJ-dDLaVy_8 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RApez9r9NrVHQrGBLjjvnhI3mdcyTcK-5pnJ-dDLaVy_8.trig
+Signed and trusty: https://w3id.org/np/RApez9r9NrVHQrGBLjjvnhI3mdcyTcK-5pnJ-dDLaVy_8
+LABEL: identity-crosswalk: Observation Domain
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 10 (average: 10.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 30 (average: 30.0)
+=== 128 / 192 : RAPIRK1XXO15MZzr7ieqk1s1ZvA57l2r3N9RprSAANUcs ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAPIRK1XXO15MZzr7ieqk1s1ZvA57l2r3N9RprSAANUcs.trig
+Signed and trusty: https://w3id.org/np/RAPIRK1XXO15MZzr7ieqk1s1ZvA57l2r3N9RprSAANUcs
+LABEL: identity-crosswalk: Interpretation
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 9 (average: 9.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 29 (average: 29.0)
+=== 129 / 192 : RApuVPBAaHMajlJRloKalqooXEFBGgyxFLvkQYk4lKuGY ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RApuVPBAaHMajlJRloKalqooXEFBGgyxFLvkQYk4lKuGY.trig
+Signed and trusty: https://w3id.org/np/RApuVPBAaHMajlJRloKalqooXEFBGgyxFLvkQYk4lKuGY
+LABEL: ORKG resource: Identity-Preserving Variation
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 3 (average: 3.0)
+Provenance triples: 69 (average: 69.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 89 (average: 89.0)
+=== 130 / 192 : RApZrt9Hp6A_372y5wAVlYByJ-WUZoiI2eHdyWEKb4nnQ ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RApZrt9Hp6A_372y5wAVlYByJ-WUZoiI2eHdyWEKb4nnQ.trig
+Signed and trusty: https://w3id.org/np/RApZrt9Hp6A_372y5wAVlYByJ-WUZoiI2eHdyWEKb4nnQ
+LABEL: dio-mf-identities: Graph Density
+TYPES:
+- https://schema.org/DefinedTerm
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 30 (average: 30.0)
+=== 131 / 192 : RAQ9GHNQqLlmBdPBtvF53B1kL4fbbMnekefDf0zDQgQzA ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAQ9GHNQqLlmBdPBtvF53B1kL4fbbMnekefDf0zDQgQzA.trig
+Signed and trusty: https://w3id.org/np/RAQ9GHNQqLlmBdPBtvF53B1kL4fbbMnekefDf0zDQgQzA
+LABEL: ORKG resource: Personalized PageRank Reachability
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 9 (average: 9.0)
+Provenance triples: 180 (average: 180.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 206 (average: 206.0)
+=== 132 / 192 : RAqiPsx43BWzTBE4qHmcs1H19SIgjlkO205DREHS4owNA ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAqiPsx43BWzTBE4qHmcs1H19SIgjlkO205DREHS4owNA.trig
+Signed and trusty: https://w3id.org/np/RAqiPsx43BWzTBE4qHmcs1H19SIgjlkO205DREHS4owNA
+LABEL: ORKG resource: Temporal Discontinuity
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 2 (average: 2.0)
+Provenance triples: 51 (average: 51.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 70 (average: 70.0)
+=== 133 / 192 : RAqMqmPoIDJ1PVzSYqji1V7fWYAC9tSO56SPKmSu2x24g ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAqMqmPoIDJ1PVzSYqji1V7fWYAC9tSO56SPKmSu2x24g.trig
+Signed and trusty: https://w3id.org/np/RAqMqmPoIDJ1PVzSYqji1V7fWYAC9tSO56SPKmSu2x24g
+LABEL: ORKG resource: Merge Failure
+TYPES:
+- https://orkg.org/predicate/P24009
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 26 (average: 26.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 44 (average: 44.0)
+=== 134 / 192 : RAQMXcKEHmScdZRaFeQMdwCB8EdNbJgJ8NvRNFVdIrcnc ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAQMXcKEHmScdZRaFeQMdwCB8EdNbJgJ8NvRNFVdIrcnc.trig
+Signed and trusty: https://w3id.org/np/RAQMXcKEHmScdZRaFeQMdwCB8EdNbJgJ8NvRNFVdIrcnc
+LABEL: dio-mf-identities: Local Cluster Density
+TYPES:
+- https://method.danielberanek.cz/dio-mf/#MetricSpecification
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 27 (average: 27.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 46 (average: 46.0)
+=== 135 / 192 : RAqoi2nnE7epk_9OCarwdwRuS7NOWL4f1Oq3qlQxFs9Ns ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAqoi2nnE7epk_9OCarwdwRuS7NOWL4f1Oq3qlQxFs9Ns.trig
+Signed and trusty: https://w3id.org/np/RAqoi2nnE7epk_9OCarwdwRuS7NOWL4f1Oq3qlQxFs9Ns
+LABEL: dio-mf-identities: Euclidean Distance (Vector Space)
+TYPES:
+- https://schema.org/DefinedTerm
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 30 (average: 30.0)
+=== 136 / 192 : RAqoxg3sEgAz3jB-rP-2sjn-E0GGiAeoCMUNeQMcY01Bs ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAqoxg3sEgAz3jB-rP-2sjn-E0GGiAeoCMUNeQMcY01Bs.trig
+Signed and trusty: https://w3id.org/np/RAqoxg3sEgAz3jB-rP-2sjn-E0GGiAeoCMUNeQMcY01Bs
+LABEL: ORKG resource: Observer
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 2 (average: 2.0)
+Provenance triples: 51 (average: 51.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 70 (average: 70.0)
+=== 137 / 192 : RAr_CfFP8v38WdX6EyHJx1K1akbFhyg68bGZ4XGNbOHxc ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAr_CfFP8v38WdX6EyHJx1K1akbFhyg68bGZ4XGNbOHxc.trig
+Signed and trusty: https://w3id.org/np/RAr_CfFP8v38WdX6EyHJx1K1akbFhyg68bGZ4XGNbOHxc
+LABEL: identity-crosswalk: Semantic Fragmentation
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 14 (average: 14.0)
+Provenance triples: 5 (average: 5.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 36 (average: 36.0)
+=== 138 / 192 : RArcojGYtBkmQEca2aT7k0eOhLnDcY1myj40o70kr5Lv4 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RArcojGYtBkmQEca2aT7k0eOhLnDcY1myj40o70kr5Lv4.trig
+Signed and trusty: https://w3id.org/np/RArcojGYtBkmQEca2aT7k0eOhLnDcY1myj40o70kr5Lv4
+LABEL: ORKG resource: Identity Collapse
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 2 (average: 2.0)
+Provenance triples: 43 (average: 43.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 62 (average: 62.0)
+=== 139 / 192 : RARjoFH1vwjabNDxiUAb9x_4i611jAtY51BTI6hZjosl4 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RARjoFH1vwjabNDxiUAb9x_4i611jAtY51BTI6hZjosl4.trig
+Signed and trusty: https://w3id.org/np/RARjoFH1vwjabNDxiUAb9x_4i611jAtY51BTI6hZjosl4
+LABEL: ORKG resource: The Crisis of Entity Resolution in Heterogeneous AI Environments: Data, Financial, and Semantic Dimensions
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 36 (average: 36.0)
+Provenance triples: 652 (average: 652.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 705 (average: 705.0)
+=== 140 / 192 : RArNbx2ONy-FRsly2ojJh5wWgXUszYAxGwwNwmdZjgLLg ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RArNbx2ONy-FRsly2ojJh5wWgXUszYAxGwwNwmdZjgLLg.trig
+Signed and trusty: https://w3id.org/np/RArNbx2ONy-FRsly2ojJh5wWgXUszYAxGwwNwmdZjgLLg
+LABEL: identity-crosswalk: Temporal Misalignment
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 12 (average: 12.0)
+Provenance triples: 4 (average: 4.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 33 (average: 33.0)
+=== 141 / 192 : RArPaK3dK42alfMYTXRtvZTbnwvEi_Bii5AALonwoofA4 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RArPaK3dK42alfMYTXRtvZTbnwvEi_Bii5AALonwoofA4.trig
+Signed and trusty: https://w3id.org/np/RArPaK3dK42alfMYTXRtvZTbnwvEi_Bii5AALonwoofA4
+LABEL: ORKG resource: Graph Authority Score
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 10 (average: 10.0)
+Provenance triples: 199 (average: 199.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 226 (average: 226.0)
+=== 142 / 192 : RArrUDEdnccK1lXM5vESvyUIjfZjDhpxes8OWXXoWJDFc ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RArrUDEdnccK1lXM5vESvyUIjfZjDhpxes8OWXXoWJDFc.trig
+Signed and trusty: https://w3id.org/np/RArrUDEdnccK1lXM5vESvyUIjfZjDhpxes8OWXXoWJDFc
+LABEL: ORKG resource: analysis
+TYPES:
+- https://orkg.org/predicate/P1005
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 34 (average: 34.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 52 (average: 52.0)
+=== 143 / 192 : RArxVmT1CgtYRx81kXw3fLx3WZ8UnRgVJJE_Ti2SaLKz4 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RArxVmT1CgtYRx81kXw3fLx3WZ8UnRgVJJE_Ti2SaLKz4.trig
+Signed and trusty: https://w3id.org/np/RArxVmT1CgtYRx81kXw3fLx3WZ8UnRgVJJE_Ti2SaLKz4
+LABEL: identity-crosswalk: Reconstruction Capture
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 31 (average: 31.0)
+=== 144 / 192 : RARZq9diMNjJL4j3Pj9JvSb4i_pRGTLG_HVv8MP33rChY ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RARZq9diMNjJL4j3Pj9JvSb4i_pRGTLG_HVv8MP33rChY.trig
+Signed and trusty: https://w3id.org/np/RARZq9diMNjJL4j3Pj9JvSb4i_pRGTLG_HVv8MP33rChY
+LABEL: ORKG resource: Daniel Berßnek (2026) Ś DIO/ODI MCP (Version 0.1.5, software release)
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 229 (average: 229.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 257 (average: 257.0)
+=== 145 / 192 : RAs_HTLnPNEJp314y0yaFSO7Ew-dQoxNk6SHEEwRgWBoY ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAs_HTLnPNEJp314y0yaFSO7Ew-dQoxNk6SHEEwRgWBoY.trig
+Signed and trusty: https://w3id.org/np/RAs_HTLnPNEJp314y0yaFSO7Ew-dQoxNk6SHEEwRgWBoY
+LABEL: ORKG resource: Digital Identity Optimization (DIO): A Conceptual Framework for Entity-Based Visibility in the Age of AI-Mediated Search
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 10 (average: 10.0)
+Provenance triples: 227 (average: 227.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 254 (average: 254.0)
+=== 146 / 192 : RAS-6tSQsJuwI9nq9HJFfwEW7Vgkm4BvwlAIkfa5TSzbE ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAS-6tSQsJuwI9nq9HJFfwEW7Vgkm4BvwlAIkfa5TSzbE.trig
+Signed and trusty: https://w3id.org/np/RAS-6tSQsJuwI9nq9HJFfwEW7Vgkm4BvwlAIkfa5TSzbE
+LABEL: identity-crosswalk: DIO/ODI Reference Vocabulary
+TYPES:
+- http://www.w3.org/2004/02/skos/core#ConceptScheme
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 16 (average: 16.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 35 (average: 35.0)
+=== 147 / 192 : RAs8SD6IsuxI2lKHsJvZqxj-mUH8KvKTwFBLeJYwnkqfY ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAs8SD6IsuxI2lKHsJvZqxj-mUH8KvKTwFBLeJYwnkqfY.trig
+Signed and trusty: https://w3id.org/np/RAs8SD6IsuxI2lKHsJvZqxj-mUH8KvKTwFBLeJYwnkqfY
+LABEL: ORKG resource: Personalized PageRank
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 3 (average: 3.0)
+Provenance triples: 52 (average: 52.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 72 (average: 72.0)
+=== 148 / 192 : RASlNDeoYM59UKWPDdW3qAxV9zkds3czwUjoW3qycfTao ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RASlNDeoYM59UKWPDdW3qAxV9zkds3czwUjoW3qycfTao.trig
+Signed and trusty: https://w3id.org/np/RASlNDeoYM59UKWPDdW3qAxV9zkds3czwUjoW3qycfTao
+LABEL: ORKG resource: How can identity reconstruction mechanisms, optimizable identity problems, and deliberate identity-optimization interventions be analytically distinguished in heterogeneous digital environments while preserving referential continuity?
+TYPES:
+- https://orkg.org/predicate/P15001
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 34 (average: 34.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 52 (average: 52.0)
+=== 149 / 192 : RASpmJzxtvCbBsH02KZ6VlC1H61ksFDLjVcs_UTBYT7p8 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RASpmJzxtvCbBsH02KZ6VlC1H61ksFDLjVcs_UTBYT7p8.trig
+Signed and trusty: https://w3id.org/np/RASpmJzxtvCbBsH02KZ6VlC1H61ksFDLjVcs_UTBYT7p8
+LABEL: ORKG resource: Identity-Preserving Constraint
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 3 (average: 3.0)
+Provenance triples: 68 (average: 68.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 88 (average: 88.0)
+=== 150 / 192 : RASTh9gZMWEm3rBjxs-NlOYj7Rssy2d228EUlzYWTQtsg ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RASTh9gZMWEm3rBjxs-NlOYj7Rssy2d228EUlzYWTQtsg.trig
+Signed and trusty: https://w3id.org/np/RASTh9gZMWEm3rBjxs-NlOYj7Rssy2d228EUlzYWTQtsg
+LABEL: dio-mf-identities: related metric
+TYPES:
+- http://www.w3.org/2002/07/owl#ObjectProperty
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 5 (average: 5.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 24 (average: 24.0)
+=== 151 / 192 : RASZGIUDUH57AdVoQO6IftvBlXE9jAYeb7MwgT701gqoc ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RASZGIUDUH57AdVoQO6IftvBlXE9jAYeb7MwgT701gqoc.trig
+Signed and trusty: https://w3id.org/np/RASZGIUDUH57AdVoQO6IftvBlXE9jAYeb7MwgT701gqoc
+LABEL: ORKG resource: Contextual Adequacy Failure
+TYPES:
+- https://orkg.org/predicate/P231048
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 34 (average: 34.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 52 (average: 52.0)
+=== 152 / 192 : RAt8fJkBSMatGlSZLiqWPMLcTnGPartU-RTvKPNZ4Dj4U ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAt8fJkBSMatGlSZLiqWPMLcTnGPartU-RTvKPNZ4Dj4U.trig
+Signed and trusty: https://w3id.org/np/RAt8fJkBSMatGlSZLiqWPMLcTnGPartU-RTvKPNZ4Dj4U
+LABEL: ORKG resource: Graph Neural Network Message Passing
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 4 (average: 4.0)
+Provenance triples: 70 (average: 70.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 91 (average: 91.0)
+=== 153 / 192 : RAtjnDu8z1DqgSlAzZ3f_XL5C8U36GaiYgTEcyU1JG1Sg ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAtjnDu8z1DqgSlAzZ3f_XL5C8U36GaiYgTEcyU1JG1Sg.trig
+Signed and trusty: https://w3id.org/np/RAtjnDu8z1DqgSlAzZ3f_XL5C8U36GaiYgTEcyU1JG1Sg
+LABEL: ORKG resource: DIO/ODI-Informed Agentic Entity Resolution: Commit-Boundary Architecture Mapping
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 6 (average: 6.0)
+Provenance triples: 105 (average: 105.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 128 (average: 128.0)
+=== 154 / 192 : RATMmb4Kg80Vpnr982AweoRJe5JdZF7JgbY-_dSUiDEOk ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RATMmb4Kg80Vpnr982AweoRJe5JdZF7JgbY-_dSUiDEOk.trig
+Signed and trusty: https://w3id.org/np/RATMmb4Kg80Vpnr982AweoRJe5JdZF7JgbY-_dSUiDEOk
+LABEL: ORKG resource: description
+TYPES:
+- https://orkg.org/predicate/METHOD
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 35 (average: 35.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 53 (average: 53.0)
+=== 155 / 192 : RATN182-seqRJpKuwgXsGVS-8aBfWdFVPHYc3udFUKXUA ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RATN182-seqRJpKuwgXsGVS-8aBfWdFVPHYc3udFUKXUA.trig
+Signed and trusty: https://w3id.org/np/RATN182-seqRJpKuwgXsGVS-8aBfWdFVPHYc3udFUKXUA
+LABEL: identity-crosswalk: Merge Failure
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 10 (average: 10.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 30 (average: 30.0)
+=== 156 / 192 : RATtp5Dogu95Cw3Ezg4ZEEwta7fUWBNkIjUtjDytyIMkM ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RATtp5Dogu95Cw3Ezg4ZEEwta7fUWBNkIjUtjDytyIMkM.trig
+Signed and trusty: https://w3id.org/np/RATtp5Dogu95Cw3Ezg4ZEEwta7fUWBNkIjUtjDytyIMkM
+LABEL: identity-crosswalk: Identity-Preserving Constraints
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 13 (average: 13.0)
+Provenance triples: 4 (average: 4.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 34 (average: 34.0)
+=== 157 / 192 : RAttv_47YzvraPoc8KGQFF61ixz7xGwQHfbgjIhOydyc0 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAttv_47YzvraPoc8KGQFF61ixz7xGwQHfbgjIhOydyc0.trig
+Signed and trusty: https://w3id.org/np/RAttv_47YzvraPoc8KGQFF61ixz7xGwQHfbgjIhOydyc0
+LABEL: ORKG resource: Semantic Connectome
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 219 (average: 219.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 247 (average: 247.0)
+=== 158 / 192 : RAtVG9SsVWdutfFpBSliXs89xzoxvSRcC4KHj4fFhi9qY ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAtVG9SsVWdutfFpBSliXs89xzoxvSRcC4KHj4fFhi9qY.trig
+Signed and trusty: https://w3id.org/np/RAtVG9SsVWdutfFpBSliXs89xzoxvSRcC4KHj4fFhi9qY
+LABEL: identity-crosswalk: Referential Reconstruction Failure
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 14 (average: 14.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 34 (average: 34.0)
+=== 159 / 192 : RAtXd18E1Ls556RGKmoZrGKMCNtzZ2rSASkmREUCYURNY ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAtXd18E1Ls556RGKmoZrGKMCNtzZ2rSASkmREUCYURNY.trig
+Signed and trusty: https://w3id.org/np/RAtXd18E1Ls556RGKmoZrGKMCNtzZ2rSASkmREUCYURNY
+LABEL: identity-crosswalk: Referential Continuity
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 31 (average: 31.0)
+=== 160 / 192 : RAty3nPi2tkE38WCz3IzU41QJ7zWCYGD8Zjr4Xc8MP1vQ ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAty3nPi2tkE38WCz3IzU41QJ7zWCYGD8Zjr4Xc8MP1vQ.trig
+Signed and trusty: https://w3id.org/np/RAty3nPi2tkE38WCz3IzU41QJ7zWCYGD8Zjr4Xc8MP1vQ
+LABEL: identity-crosswalk: Digital Identity Optimization
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 13 (average: 13.0)
+Provenance triples: 4 (average: 4.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 34 (average: 34.0)
+=== 161 / 192 : RAU_v9Ljf2asUi5y3_Eb4lGDhVtF2utZHKqMRJHzZAcMc ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAU_v9Ljf2asUi5y3_Eb4lGDhVtF2utZHKqMRJHzZAcMc.trig
+Signed and trusty: https://w3id.org/np/RAU_v9Ljf2asUi5y3_Eb4lGDhVtF2utZHKqMRJHzZAcMc
+LABEL: identity-crosswalk: https://danielberanek.cz/#person
+TYPES:
+- http://purl.org/dc/terms/Agent
+- https://schema.org/Person
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 5 (average: 5.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 24 (average: 24.0)
+=== 162 / 192 : RAu_X4BZujx3LHIwyEibtjS-0BjEbZnxZVRvf3g_2nQic ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAu_X4BZujx3LHIwyEibtjS-0BjEbZnxZVRvf3g_2nQic.trig
+Signed and trusty: https://w3id.org/np/RAu_X4BZujx3LHIwyEibtjS-0BjEbZnxZVRvf3g_2nQic
+LABEL: ORKG resource: sensitivity analysis
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 3 (average: 3.0)
+Provenance triples: 53 (average: 53.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 73 (average: 73.0)
+=== 163 / 192 : RAU1b6AEvY60fbRbXhRo4dEvnwNsGBxSHK-y0sQvwgCPQ ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAU1b6AEvY60fbRbXhRo4dEvnwNsGBxSHK-y0sQvwgCPQ.trig
+Signed and trusty: https://w3id.org/np/RAU1b6AEvY60fbRbXhRo4dEvnwNsGBxSHK-y0sQvwgCPQ
+LABEL: ORKG resource: DIO/ODI Reference Vocabulary (SKOS ConceptScheme)
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 4 (average: 4.0)
+Provenance triples: 91 (average: 91.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 112 (average: 112.0)
+=== 164 / 192 : RAU1prExviB-AuTmA97IMdPip5uW1giQoCs5FgjAgfje0 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAU1prExviB-AuTmA97IMdPip5uW1giQoCs5FgjAgfje0.trig
+Signed and trusty: https://w3id.org/np/RAU1prExviB-AuTmA97IMdPip5uW1giQoCs5FgjAgfje0
+LABEL: registry-records: https://semantic.farm/registry/dio-odi
+TYPES:
+- http://www.w3.org/ns/dcat#CatalogRecord
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 6 (average: 6.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 25 (average: 25.0)
+=== 165 / 192 : RAU2GRFLvOHvhA-9S8hGZP48qPa7l6Q5Pr3WP6J0B0Pgc ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAU2GRFLvOHvhA-9S8hGZP48qPa7l6Q5Pr3WP6J0B0Pgc.trig
+Signed and trusty: https://w3id.org/np/RAU2GRFLvOHvhA-9S8hGZP48qPa7l6Q5Pr3WP6J0B0Pgc
+LABEL: identity-crosswalk: Semantic Robustness
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 10 (average: 10.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 30 (average: 30.0)
+=== 166 / 192 : RAu-6MAwCx4cKvoZk2jyd7QSTwBPgVE9xe7T8cRAAEPdw ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAu-6MAwCx4cKvoZk2jyd7QSTwBPgVE9xe7T8cRAAEPdw.trig
+Signed and trusty: https://w3id.org/np/RAu-6MAwCx4cKvoZk2jyd7QSTwBPgVE9xe7T8cRAAEPdw
+LABEL: ORKG resource: Invariance Coefficient
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 10 (average: 10.0)
+Provenance triples: 199 (average: 199.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 226 (average: 226.0)
+=== 167 / 192 : RAu8LEXjx7ESkF10KT9kHpXKARgOU4-3Tmsln4yyf9nNM ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAu8LEXjx7ESkF10KT9kHpXKARgOU4-3Tmsln4yyf9nNM.trig
+Signed and trusty: https://w3id.org/np/RAu8LEXjx7ESkF10KT9kHpXKARgOU4-3Tmsln4yyf9nNM
+LABEL: ORKG resource: DIO Problem
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 3 (average: 3.0)
+Provenance triples: 69 (average: 69.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 89 (average: 89.0)
+=== 168 / 192 : RAUdWjVO7v2uUNYxUcNxVcf0bJ9KX6c01xPpLwIShqtdY ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAUdWjVO7v2uUNYxUcNxVcf0bJ9KX6c01xPpLwIShqtdY.trig
+Signed and trusty: https://w3id.org/np/RAUdWjVO7v2uUNYxUcNxVcf0bJ9KX6c01xPpLwIShqtdY
+LABEL: ORKG resource: Digital Identity Optimization
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 4 (average: 4.0)
+Provenance triples: 86 (average: 86.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 107 (average: 107.0)
+=== 169 / 192 : RAvRi0xwl3wM8g_QrsTW0dmi2yyXHNE90C7t7tvAdf-e0 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAvRi0xwl3wM8g_QrsTW0dmi2yyXHNE90C7t7tvAdf-e0.trig
+Signed and trusty: https://w3id.org/np/RAvRi0xwl3wM8g_QrsTW0dmi2yyXHNE90C7t7tvAdf-e0
+LABEL: ORKG resource: DIO/ODI Reference Model (concept DOI)
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 6 (average: 6.0)
+Provenance triples: 140 (average: 140.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 163 (average: 163.0)
+=== 170 / 192 : RAvZ4KDlF1CV0DzsqlH_fsSo1sG_NF7laWNEbSsS1j2O4 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAvZ4KDlF1CV0DzsqlH_fsSo1sG_NF7laWNEbSsS1j2O4.trig
+Signed and trusty: https://w3id.org/np/RAvZ4KDlF1CV0DzsqlH_fsSo1sG_NF7laWNEbSsS1j2O4
+LABEL: ORKG resource: Metric configurations as the object of observation and cross-metric relationships as the subject of analysis
+TYPES:
+- https://orkg.org/predicate/P20115
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 33 (average: 33.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 51 (average: 51.0)
+=== 171 / 192 : RAW5K9T8PYcb-5_FEuIIqiGjiGmaTO2v-H30MnFkgs_qU ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAW5K9T8PYcb-5_FEuIIqiGjiGmaTO2v-H30MnFkgs_qU.trig
+Signed and trusty: https://w3id.org/np/RAW5K9T8PYcb-5_FEuIIqiGjiGmaTO2v-H30MnFkgs_qU
+LABEL: identity-crosswalk: Distributed Digital Representational State
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 10 (average: 10.0)
+Provenance triples: 3 (average: 3.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 30 (average: 30.0)
+=== 172 / 192 : RAw5Q_0dfKXw91jVw1ID1mdGrnusjy29sFdG4Z1WEAdQQ ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAw5Q_0dfKXw91jVw1ID1mdGrnusjy29sFdG4Z1WEAdQQ.trig
+Signed and trusty: https://w3id.org/np/RAw5Q_0dfKXw91jVw1ID1mdGrnusjy29sFdG4Z1WEAdQQ
+LABEL: ORKG resource: Statistical Association
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 4 (average: 4.0)
+Provenance triples: 70 (average: 70.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 91 (average: 91.0)
+=== 173 / 192 : RAwEPqXtY0QLdi-c4-muix2Qj9bOnMqB_SAqKSqM-IQS8 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAwEPqXtY0QLdi-c4-muix2Qj9bOnMqB_SAqKSqM-IQS8.trig
+Signed and trusty: https://w3id.org/np/RAwEPqXtY0QLdi-c4-muix2Qj9bOnMqB_SAqKSqM-IQS8
+LABEL: dio-mf-identities: Statistical Association
+TYPES:
+- https://schema.org/DefinedTerm
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 30 (average: 30.0)
+=== 174 / 192 : RAWKymSowBgua-KGEjAuUao71sg53ruw-IL8XHAxBFBbs ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAWKymSowBgua-KGEjAuUao71sg53ruw-IL8XHAxBFBbs.trig
+Signed and trusty: https://w3id.org/np/RAWKymSowBgua-KGEjAuUao71sg53ruw-IL8XHAxBFBbs
+LABEL: ORKG resource: Entity Retrieval Quality
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 10 (average: 10.0)
+Provenance triples: 199 (average: 199.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 226 (average: 226.0)
+=== 175 / 192 : RAwNfoaGe2pewxfLxyszYjae9osoEaSDpahIevZpE3czE ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAwNfoaGe2pewxfLxyszYjae9osoEaSDpahIevZpE3czE.trig
+Signed and trusty: https://w3id.org/np/RAwNfoaGe2pewxfLxyszYjae9osoEaSDpahIevZpE3czE
+LABEL: identity-crosswalk: Reconstruction
+TYPES:
+- http://www.w3.org/2004/02/skos/core#Concept
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 4 (average: 4.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 32 (average: 32.0)
+=== 176 / 192 : RAx5ub2WmhR5sNxEZjnY-7KOWLP1XiT7APamgtLiKcC80 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAx5ub2WmhR5sNxEZjnY-7KOWLP1XiT7APamgtLiKcC80.trig
+Signed and trusty: https://w3id.org/np/RAx5ub2WmhR5sNxEZjnY-7KOWLP1XiT7APamgtLiKcC80
+LABEL: ORKG resource: From Metric Values to Configurations: A Multi-Metric Methodology for Observing Digital Identity Representations within Digital Identity Optimization (DIO)
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 40 (average: 40.0)
+Provenance triples: 695 (average: 695.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 752 (average: 752.0)
+=== 177 / 192 : RAXx4llMWAd0ys2HljC3DMGiLAQcjX8V9oXBZgYLHKHqo ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAXx4llMWAd0ys2HljC3DMGiLAQcjX8V9oXBZgYLHKHqo.trig
+Signed and trusty: https://w3id.org/np/RAXx4llMWAd0ys2HljC3DMGiLAQcjX8V9oXBZgYLHKHqo
+LABEL: dio-mf-identities: Metric Specification
+TYPES:
+- http://www.w3.org/2002/07/owl#Class
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 5 (average: 5.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 24 (average: 24.0)
+=== 178 / 192 : RAy_phtAxY7LBvYZ9KHCzidiy6IUUd2m320wD0FApxA1I ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAy_phtAxY7LBvYZ9KHCzidiy6IUUd2m320wD0FApxA1I.trig
+Signed and trusty: https://w3id.org/np/RAy_phtAxY7LBvYZ9KHCzidiy6IUUd2m320wD0FApxA1I
+LABEL: ORKG resource: Minimum Viable Digital Identity Optimization
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 3 (average: 3.0)
+Provenance triples: 68 (average: 68.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 88 (average: 88.0)
+=== 179 / 192 : RAYIkGgjAjYEknjwnH-xnlarJSKvta5SAhtEFC27eYZZU ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAYIkGgjAjYEknjwnH-xnlarJSKvta5SAhtEFC27eYZZU.trig
+Signed and trusty: https://w3id.org/np/RAYIkGgjAjYEknjwnH-xnlarJSKvta5SAhtEFC27eYZZU
+LABEL: ORKG resource: Reconstruction Failure Modes Taxonomy: Diagnostic Refinement
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 3 (average: 3.0)
+Provenance triples: 76 (average: 76.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 96 (average: 96.0)
+=== 180 / 192 : RAYkCqqQ6gD0hRFAqY9cPhR5xBgIQcNAcMEzhOJlTV-z4 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAYkCqqQ6gD0hRFAqY9cPhR5xBgIQcNAcMEzhOJlTV-z4.trig
+Signed and trusty: https://w3id.org/np/RAYkCqqQ6gD0hRFAqY9cPhR5xBgIQcNAcMEzhOJlTV-z4
+LABEL: ORKG resource: Entity Resolution Anomaly
+TYPES:
+- https://orkg.org/predicate/P232023
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 1 (average: 1.0)
+Provenance triples: 26 (average: 26.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 44 (average: 44.0)
+=== 181 / 192 : RAzJaGJ0bgj48b9tqc1VWrBPPuyypHr1JODXwfFiUt9tA ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAzJaGJ0bgj48b9tqc1VWrBPPuyypHr1JODXwfFiUt9tA.trig
+Signed and trusty: https://w3id.org/np/RAzJaGJ0bgj48b9tqc1VWrBPPuyypHr1JODXwfFiUt9tA
+LABEL: ORKG resource: Shannon Entropy
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 3 (average: 3.0)
+Provenance triples: 53 (average: 53.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 73 (average: 73.0)
+=== 182 / 192 : RAzmh1_vI2KviTliov2JGAlqwInARgC2XhzJYsy3orJgQ ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAzmh1_vI2KviTliov2JGAlqwInARgC2XhzJYsy3orJgQ.trig
+Signed and trusty: https://w3id.org/np/RAzmh1_vI2KviTliov2JGAlqwInARgC2XhzJYsy3orJgQ
+LABEL: ORKG resource: Local Cluster Density
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 11 (average: 11.0)
+Provenance triples: 217 (average: 217.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 245 (average: 245.0)
+=== 183 / 192 : RAZNP2U7-prM6qrQ--j0b0F-E-cJrSREB4fZrM9TqSM5g ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAZNP2U7-prM6qrQ--j0b0F-E-cJrSREB4fZrM9TqSM5g.trig
+Signed and trusty: https://w3id.org/np/RAZNP2U7-prM6qrQ--j0b0F-E-cJrSREB4fZrM9TqSM5g
+LABEL: dio-mf-identities: Neighborhood Message Entropy
+TYPES:
+- https://method.danielberanek.cz/dio-mf/#MetricSpecification
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 25 (average: 25.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 44 (average: 44.0)
+=== 184 / 192 : RAZyryA0giFZXDzt9hCENNcwyUGxGengIvjiGhBudjAo0 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAZyryA0giFZXDzt9hCENNcwyUGxGengIvjiGhBudjAo0.trig
+Signed and trusty: https://w3id.org/np/RAZyryA0giFZXDzt9hCENNcwyUGxGengIvjiGhBudjAo0
+LABEL: ORKG resource: Manifest of Digital Identity Optimization (DIO) and Ontology of Digital Identity (ODI): Canonical Multilingual Edition
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 27 (average: 27.0)
+Provenance triples: 527 (average: 527.0)
+Pubinfo triples: 13 (average: 13.0)
+Total triples: 571 (average: 571.0)
+=== 185 / 192 : RA5BWitevklsWfU2FYqeKJh2D_XKbGJEEYGQS-AYZWArM ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA5BWitevklsWfU2FYqeKJh2D_XKbGJEEYGQS-AYZWArM.trig
+Signed and trusty: https://w3id.org/np/RA5BWitevklsWfU2FYqeKJh2D_XKbGJEEYGQS-AYZWArM
+LABEL: ORKG provenance evidence: resource-provenance part 1 of 2
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+- Nanopub has no assertion template.
+- Nanopub has no provenance template.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 897 (average: 897.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 11 (average: 11.0)
+Total triples: 914 (average: 914.0)
+=== 186 / 192 : RABvgUJnzc62uDffYooxDXioq9VXW8xaMa0Nff-cakGmw ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RABvgUJnzc62uDffYooxDXioq9VXW8xaMa0Nff-cakGmw.trig
+Signed and trusty: https://w3id.org/np/RABvgUJnzc62uDffYooxDXioq9VXW8xaMa0Nff-cakGmw
+LABEL: ORKG provenance evidence: resource-provenance part 2 of 2
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+- Nanopub has no assertion template.
+- Nanopub has no provenance template.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 482 (average: 482.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 11 (average: 11.0)
+Total triples: 499 (average: 499.0)
+=== 187 / 192 : RAbR-v5mYb97U6qclj3m2Lu64993mKaL0rHS1AgNk6xVY ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAbR-v5mYb97U6qclj3m2Lu64993mKaL0rHS1AgNk6xVY.trig
+Signed and trusty: https://w3id.org/np/RAbR-v5mYb97U6qclj3m2Lu64993mKaL0rHS1AgNk6xVY
+LABEL: ORKG provenance evidence: root-provenance part 1 of 4
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+- Nanopub has no assertion template.
+- Nanopub has no provenance template.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 897 (average: 897.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 11 (average: 11.0)
+Total triples: 914 (average: 914.0)
+=== 188 / 192 : RAiIwpHiT_-tzd8x4UzDZhDGBKoxy_K936DRXdNazOyyY ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAiIwpHiT_-tzd8x4UzDZhDGBKoxy_K936DRXdNazOyyY.trig
+Signed and trusty: https://w3id.org/np/RAiIwpHiT_-tzd8x4UzDZhDGBKoxy_K936DRXdNazOyyY
+LABEL: ORKG provenance evidence: root-provenance part 2 of 4
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+- Nanopub has no assertion template.
+- Nanopub has no provenance template.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 896 (average: 896.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 11 (average: 11.0)
+Total triples: 913 (average: 913.0)
+=== 189 / 192 : RAdgHDirTtB0pgdKJpFKM2CFlyY8ZXy41ZfujtFRMFrVQ ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RAdgHDirTtB0pgdKJpFKM2CFlyY8ZXy41ZfujtFRMFrVQ.trig
+Signed and trusty: https://w3id.org/np/RAdgHDirTtB0pgdKJpFKM2CFlyY8ZXy41ZfujtFRMFrVQ
+LABEL: ORKG provenance evidence: root-provenance part 3 of 4
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+- Nanopub has no assertion template.
+- Nanopub has no provenance template.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 899 (average: 899.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 11 (average: 11.0)
+Total triples: 916 (average: 916.0)
+=== 190 / 192 : RA1d_JjWYB8rk-kwjDTH99bWUerNfudy7Bp_PkbXXWeuc ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA1d_JjWYB8rk-kwjDTH99bWUerNfudy7Bp_PkbXXWeuc.trig
+Signed and trusty: https://w3id.org/np/RA1d_JjWYB8rk-kwjDTH99bWUerNfudy7Bp_PkbXXWeuc
+LABEL: ORKG provenance evidence: root-provenance part 4 of 4
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+- Nanopub has no assertion template.
+- Nanopub has no provenance template.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 860 (average: 860.0)
+Provenance triples: 2 (average: 2.0)
+Pubinfo triples: 11 (average: 11.0)
+Total triples: 877 (average: 877.0)
+=== 191 / 192 : RA2wy71rU7U62D6vggAQH5EEijfELnO0gjLCRt6YKDMEs ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\component-audit\RA2wy71rU7U62D6vggAQH5EEijfELnO0gjLCRt6YKDMEs.trig
+Signed and trusty: https://w3id.org/np/RA2wy71rU7U62D6vggAQH5EEijfELnO0gjLCRt6YKDMEs
+LABEL: ORKG resource: Constraining the Commit Boundary: A DIO/ODI-Informed Authorization Guardrail for Agentic Entity Resolution
+TYPES:
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no types.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 75 (average: 75.0)
+Provenance triples: 4 (average: 4.0)
+Pubinfo triples: 15 (average: 15.0)
+Total triples: 98 (average: 98.0)
+=== 192 / 192 : RAogKyqtOaCk8q-gKTZ2gGWC3He4Q_RgVuAWz0vJbutvs ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\verified-RAogKyqtOaCk8q-gKTZ2gGWC3He4Q_RgVuAWz0vJbutvs.trig
+Signed and trusty: https://w3id.org/np/RAogKyqtOaCk8q-gKTZ2gGWC3He4Q_RgVuAWz0vJbutvs
+LABEL: DIO/ODI ORKG Interoperability Export v2.0.0
+TYPES:
+- http://www.w3.org/ns/dcat#Dataset
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+Nanopublications: 1
+Head triples: 4 (average: 4.0)
+Assertion triples: 16 (average: 16.0)
+Provenance triples: 6 (average: 6.0)
+Pubinfo triples: 199 (average: 199.0)
+Total triples: 225 (average: 225.0)

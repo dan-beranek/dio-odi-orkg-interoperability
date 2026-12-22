@@ -1,0 +1,1 @@
+﻿[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAogKyqtOaCk8q-gKTZ2gGWC3He4Q_RgVuAWz0vJbutvs shows some issues: [Nanopub creation time is older than one hour.]

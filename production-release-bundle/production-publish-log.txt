@@ -1,0 +1,238 @@
+=== Publish Assertion template | EXIT 0 ===
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAzYLZw1T8UbLQBPSNxgmMzVnS_pB2Wj4tpuwr7P0vwRI shows some issues: [Nanopub creation time is older than one hour.]
+1 nanopub published at https://registry.knowledgepixels.com/
+https://registry.knowledgepixels.com/np/RAzYLZw1T8UbLQBPSNxgmMzVnS_pB2Wj4tpuwr7P0vwRI
+=== Retrieve Assertion template | EXIT 0 ===
+1 nanopubs retrieved and saved in C:\DIO\NANO\repair-v6\final-test-publish\production-release-bundle\production-verified-RAzYLZw1T8UbLQBPSNxgmMzVnS_pB2Wj4tpuwr7P0vwRI.trig
+=== Verify signature Assertion template | EXIT 0 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\production-release-bundle\production-verified-RAzYLZw1T8UbLQBPSNxgmMzVnS_pB2Wj4tpuwr7P0vwRI.trig
+Signed and trusty: https://w3id.org/np/RAzYLZw1T8UbLQBPSNxgmMzVnS_pB2Wj4tpuwr7P0vwRI
+LABEL: DIO/ODI generic RDF assertion template
+TYPES:
+- https://w3id.org/np/o/ntemplate/AssertionTemplate
+DESCRIPTION:
+A generic, repeatable RDF triple pattern for DIO/ODI knowledge records. Each assertion triple is represented without changing its subject, predicate, or object. Subjects and predicates are existing IRIs; objects may be IRIs or literals. The template is intentionally neutral about domain classes and predicates so that it can preserve heterogeneous ORKG-derived assertions without inventing ontology equivalences or collapsing record categories.
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+=== Publish Provenance V1 | EXIT 0 ===
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAXNq49H0TGO9BHmYYy5NKB4qQgIHPNHKqBGmTc5efBCc shows some issues: [Nanopub creation time is older than one hour.]
+1 nanopub published at https://registry.knowledgepixels.com/
+https://registry.knowledgepixels.com/np/RAXNq49H0TGO9BHmYYy5NKB4qQgIHPNHKqBGmTc5efBCc
+=== Retrieve Provenance V1 | EXIT 0 ===
+1 nanopubs retrieved and saved in C:\DIO\NANO\repair-v6\final-test-publish\production-release-bundle\production-verified-RAXNq49H0TGO9BHmYYy5NKB4qQgIHPNHKqBGmTc5efBCc.trig
+=== Verify signature Provenance V1 | EXIT 0 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\production-release-bundle\production-verified-RAXNq49H0TGO9BHmYYy5NKB4qQgIHPNHKqBGmTc5efBCc.trig
+Signed and trusty: https://w3id.org/np/RAXNq49H0TGO9BHmYYy5NKB4qQgIHPNHKqBGmTc5efBCc
+LABEL: DIO/ODI generic provenance template
+TYPES:
+- https://w3id.org/np/o/ntemplate/ProvenanceTemplate
+DESCRIPTION:
+A generic, repeatable RDF triple pattern for the provenance graph of DIO/ODI nanopublications. It preserves source provenance statements as expressed, including their original predicates and objects, rather than flattening, normalizing, or reinterpreting their meaning. Subjects and predicates are IRIs; objects may be IRIs or literals.
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+=== Publish Provenance V2 | EXIT 0 ===
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAs78Q2zXzO5jXF6D59S_do6Llbry11e4520ZvGu4npxs shows some issues: [Nanopub creation time is older than one hour.]
+1 nanopub published at https://registry.knowledgepixels.com/
+https://registry.knowledgepixels.com/np/RAs78Q2zXzO5jXF6D59S_do6Llbry11e4520ZvGu4npxs
+=== Retrieve Provenance V2 | EXIT 0 ===
+1 nanopubs retrieved and saved in C:\DIO\NANO\repair-v6\final-test-publish\production-release-bundle\production-verified-RAs78Q2zXzO5jXF6D59S_do6Llbry11e4520ZvGu4npxs.trig
+=== Verify signature Provenance V2 | EXIT 0 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\production-release-bundle\production-verified-RAs78Q2zXzO5jXF6D59S_do6Llbry11e4520ZvGu4npxs.trig
+Signed and trusty: https://w3id.org/np/RAs78Q2zXzO5jXF6D59S_do6Llbry11e4520ZvGu4npxs
+LABEL: DIO/ODI generic provenance template
+TYPES:
+- https://w3id.org/np/o/ntemplate/ProvenanceTemplate
+DESCRIPTION:
+A generic, repeatable RDF triple pattern for DIO/ODI nanopublication provenance. It preserves source provenance statements as expressed and supports explicit prov:wasDerivedFrom links from the local assertion graph to its source statements or source graph. It does not flatten, normalize, or reinterpret source provenance.
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+=== Publish Custom Pubinfo template | EXIT 0 ===
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAtbgPn8JoTDsGGh5x0ibjn3KIeYQH6YjM8I268aAhBSU shows some issues: [Nanopub creation time is older than one hour., Nanopub has no assertion template.]
+1 nanopub published at https://registry.knowledgepixels.com/
+https://registry.knowledgepixels.com/np/RAtbgPn8JoTDsGGh5x0ibjn3KIeYQH6YjM8I268aAhBSU
+=== Retrieve Custom Pubinfo template | EXIT 0 ===
+1 nanopubs retrieved and saved in C:\DIO\NANO\repair-v6\final-test-publish\production-release-bundle\production-verified-RAtbgPn8JoTDsGGh5x0ibjn3KIeYQH6YjM8I268aAhBSU.trig
+=== Verify signature Custom Pubinfo template | EXIT 0 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\production-release-bundle\production-verified-RAtbgPn8JoTDsGGh5x0ibjn3KIeYQH6YjM8I268aAhBSU.trig
+Signed and trusty: https://w3id.org/np/RAtbgPn8JoTDsGGh5x0ibjn3KIeYQH6YjM8I268aAhBSU
+LABEL: Pubinfo template: DIO/ODI publication metadata
+TYPES:
+- https://w3id.org/np/o/ntemplate/PubinfoTemplate
+DESCRIPTION:
+Requires a nanopublication title and a self-referential identifier; permits zero or more links to component nanopublications through dct:hasPart.
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+- Nanopub has no assertion template.
+Summary: 1 trusty with signature; 1 nanopub with issues
+=== Publish Provenance V3b | EXIT 0 ===
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAMaRtNXM-hTqMHL9wIm1k_c0swG5dMQJruD5vTWHGCfY shows some issues: [Nanopub creation time is older than one hour.]
+1 nanopub published at https://registry.knowledgepixels.com/
+https://registry.knowledgepixels.com/np/RAMaRtNXM-hTqMHL9wIm1k_c0swG5dMQJruD5vTWHGCfY
+=== Retrieve Provenance V3b | EXIT 0 ===
+1 nanopubs retrieved and saved in C:\DIO\NANO\repair-v6\final-test-publish\production-release-bundle\production-verified-RAMaRtNXM-hTqMHL9wIm1k_c0swG5dMQJruD5vTWHGCfY.trig
+=== Verify signature Provenance V3b | EXIT 0 ===
+Reading file: C:\DIO\NANO\repair-v6\final-test-publish\production-release-bundle\production-verified-RAMaRtNXM-hTqMHL9wIm1k_c0swG5dMQJruD5vTWHGCfY.trig
+Signed and trusty: https://w3id.org/np/RAMaRtNXM-hTqMHL9wIm1k_c0swG5dMQJruD5vTWHGCfY
+LABEL: DIO/ODI generic provenance template
+TYPES:
+- https://w3id.org/np/o/ntemplate/ProvenanceTemplate
+DESCRIPTION:
+A generic, repeatable RDF triple pattern for DIO/ODI nanopublication provenance. It preserves source provenance statements as expressed and supports explicit prov:wasDerivedFrom links from the local assertion graph to its source statements or source graph. It does not flatten, normalize, or reinterpret source provenance.
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0009-0004-0050-0264
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 1 trusty with signature; 1 nanopub with issues
+=== Publish 185 components | EXIT 1 ===
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA_3S77uJz8l8dSLOvVsvBmD20Mq8E2u05TNQHfFY95bE shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA_6gr8sBwdDJsgtiBRcdm_O0nL4POU02_tCuqUWn5-BQ shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA_6OSpU-kfvtnDDFt7zwRiDK_uKT5YcLVOY1B5k9cOZc shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA_Er4m_zWbYyK2Fn0es87ATqrLvAtygBtVV1jycMM6hk shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA_Jxp_CvOJW8i-ZDRtv_NTbT_h4pr7UteIA9Tv73UjEo shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA_MWVCpStpz2Dnh8jyFbGhvxiSHIBdkvwoTxsO3Sox9M shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA_sQjBhFeMEcMttMOEJzfdQZjifkAde4DnFLB2oIRiHI shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA_TdYnDCU00SJPPsWXX9g-CqECdVHAwCXUJF5BkouOak shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA_Zr_EqtNz5Iz15Mi1Uk2CEHCajU64XsUYlv7T4MNDzU shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA0jKi02tkfM44fE__qQHRtmj9YaC1sJMnaRPDPo6U-lE shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA1D8mun_RCFxAMkMCcE7w7QBeKMkLN5hsYAivmfRCbSg shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA1UkN0AsLyQIjGXL25e836fvsrhq7oQDnhqb0zA9Jnp0 shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA20NcGbNim3koQoeVS3s6Ebj-MLE1STEMe0yGLrBizYo shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA2Dv_Flu8rvFOWmaIwYcpzyudVZHQcBeP1EaeOYUuT4c shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA2fk33PbbIkCOZcL8A1nbsIO-rpATaoPh3u8jHM74UFU shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA2lCSAFnz0hZs2qcillLdChKffVn7trhzRNQeIFaYT2s shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA2SIRsRE21Lj9EGv1RrC5IcU5D9eROtCIyNwz_730XtY shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA2Y-mgh605GpUl6ivkdnbpKEw-mtbC0JIts9EFfUmkVM shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA3nBQR3BbvPtJQT59uwaEw-ElTOtq_dnk1afK4F1z0Wo shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA3XBItS5Oenzj-2PzNRSTBdbGa4ANWXkIgElHAADBM8w shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA49XkWbvfSkp9SR5KfujyK8cAZjGuKd-a-ZP_Sv1O4zU shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA4KzW97K48EYCt_NwmwE6tgM3URHQfBDn0Ks2OLwHRxg shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA4raB0kk1cIYb8rirHIocFubKlF3WrJvDFrw7dV6CF9k shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA5aIhIFXOpCv5MVXFuY_LwVgAAkLWiZKv52R0EzqhRu4 shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA5aTaEHasIhTruDcWDR3_SAx3VqJmC2RCy9Uxj31lrSg shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA6Mlj2YKfo9Rhqy6xjiKjMeUvmfsIF2nJyByCon-Uv0Q shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA6YBFCuVKnridBmykWkX4R4ePxlskrBK9-VNbtoeyJVo shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA7j9NaXjZtqYRPgYihoV0tkQoTbQ1cnObSbQ9mtaBryY shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA7YurW4thEGTIvxTM-nOUePJo4p7tZFkCQjVnQVmlfI4 shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA8XEueOllFTKRJWpUzoxf-OGNchf9uqhM0XUP_lLmwV4 shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA9aylpnU1l_BCzcrttdvLMZcHgcts6hvaG55oH49nEFs shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA9bBkvAFvSYa1AiOnriLkdKWsODUAw3EWhyoyApHGY4o shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA9U4Ee1rZAIVk0YaXBKBiP0Qmdrgs9soxk5vMHNXcVlg shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAA7_HoKSEYzo7EkcCgfuANaI6lXaDuxHy-AE-PTy4dbY shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAAHNrTb2jfSHW0GJg_G49HlwvRtEXmdgR0JKBvsA19G4 shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAAKGPkQId_w08AOg0J1VDqLuBjdejEEbo-baxK0ST5Hw shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAaLv5csnEDChhg7cZRjvNa00Ktd5hjzpC8JiRDpZB-Ts shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAAvc_GjUar-UDJloVIEaXdyduOD33zW1DneG91jcl4JQ shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAa-ypyP0gzJgElreH0jrZNRt33HaH1XXczx6NylZ16CY shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAb1FVaV6_-sSiYPtvNzhd_JDEDIdmuDMMFtxHp6QXBL0 shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAb416LYQ-qiVLmEBBVESmw9MR9ly4zwOfJgLoW3Ue1UI shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAb5b8cbLFDPU4urZVsDv1EUiW-FfygLpxf3ZRhd8RX1w shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAb7GCtGendCVfwt6d4vyb9mldyaNgGFmdpVzIn4UTOsQ shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RABEw2jMh0gA661H643aghhMz_tB8Uh8aSBH3ivgDn_Ak shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA-bFuXh25iUBncBjckvI3RAVuEIFZBbNxAJ3yWpl6KGI shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RABl2zAR8qYKGU4gbtXvfyzjzgsIaJHmR7_tmbZFAbJHU shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RABqZqkJnrldVbUmc5wgB8Jv0b9A1jmrVHeAYV5X-xCwo shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAbTMnwFo-ljU_sRNqUePjZrxGNw-R6ebdI3ibByjRkqs shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAbXV9hoDyFrlELPq1VWnxwuvrFggwqeuyHbHautVzyYY shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RABZZjhKJvxyylUqJhkyGw_mIHJqM3shIdm3LwXNFtgTM shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAcd8thT1jHYzIbYdErIHxvagvtTUezHCdH_fxZk4fXbM shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RACk_fbAdck_wh40uhpNxv7Kvi8-62Y_zDBer3-GYik1A shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAcohc1LFxfI1Mg7GJE7TgEFhgfw_PSPHnub4vLGt_3K8 shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RACoKYnYDet1LAymnpNrfxXbKTpEoh2bvIQtWwoVBgqBo shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAcV6QmGXBvY-P9bA4z2vL2DW6dISzXHKx7c-4YRqFuq4 shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RACXSqwSQ5eJOyUncx_epc1yiSy0pGnnPvEcxv_HvIfpE shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RADHO2f3ImxKkO1iQSLm5nDcoeOyHHNCeFt_SoBroiH0k shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RADmw4_eHSHUy4BAgdMAxtE_bBUsRzzFgimLSGxLnjqhI shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RADqf_-KVNNFVrGRFTfuX_fL1bITwRBrJUpEEvF1k-yqM shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RADsPekurGXyiEfDyGwfXsRj6ajEeXzO2tYlSYoRWLnY8 shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAdtY5xH91MHkRGEhjz6QmMLmfomo7kWGEImyGjyjxw-M shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAE8gvoYPuP-DmFc9Ru8rHnXLTBWduv3rAYppMbnWQ7Nw shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAE9IS3MwP_y1-RDDZAIt2Dl9tHMfDnNIg7Tfi0QpsKE0 shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAeBLc7O5Ou1bD5kXtAcDpyoEr8Vgp4KNVWy6fQBxD8fc shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAedErUxZSzUF9x_k9Z-9oWzU4jINd2GdEy6wORgKKTVw shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAErzRLR6cQ4HGqjOukLduha55LLC4-xGKGyuOO5lx-w8 shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAexhaZU2TLvnBdSmd8bxIN_UEwuCn3TNGsexQvYY4-Io shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAFegJ9SonrvmKx4jjp7NQ-40gYAtWjsV-4L5SXy9-JWg shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAFF71OHaCfcPHCrCHC2ekD9Yk8NJ8CDvOUSXzJ08xtB4 shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAFILeL-5bA6FLFwbtx4rpLkfvLny987hQvILgzSNIOgo shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAfpSshcK-ShakoTYIotxThp1TxFjcuTBy-cb1-52_wlg shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAfvv8UiznhKlZUjBnyrQN_GLSwZ9bvu21dlTEzN8Ruuk shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAFW9Jvv3BBRf623bG8NtA26Guc70YnPv-3AGGFWy5HYc shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAfX66CRzHR_GqzDy8hkWQ55VMIZYNHHn8gx-y4ZLN7u4 shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAg2BKLW2eSVO75Pipz86llRmBE8ZBXshZJdsNkvbRMGI shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAGgkcOVzn0eXGFJe9_JdSCRpSMn8dJFji72d2X-3zV18 shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAgpunqohD5a7rTKl2UYMkzu7If-jNStzO9ZQunZgUVGs shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAgr6CYvpuAlAlW5g_PI9a3nPDAYpjDGna4fKFI8IGC64 shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAHL89ykb-p-cN4OL9v4vq3PXo0ctf8uLP_6VDDWsE0yE shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAhSPMeNUqUw3xsvuWjDy4acqjJCXJlZ9J93HRuVqDuSU shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAI2wN7bPL1JX9dhj20-cBRKv2Bzugraxrl1FqXGGLzg8 shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAICezWeHGmG1NIan7uLRagZlArPQJ4ZVCfhW94R2b7qs shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RA-iEpsPSN6d-86OaYKoKr6EuHMyfI1oMHHP1SrWl53So shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAIYlONbdV67FBXDJpliP2l1Kbhp5m5kSwjvbbwd7miSk shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAJ6QsqBewKqFzciZOCMfq5TknpLLHntNNMlVbZ0_319A shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAjAcbQ1gezCGbj57yaZN4rwAhSaSdh09VI9Xsa9wrFyg shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAjafECLz4rApgiPwJWTjofOD6z1nZe1f6ze3B8vAVMCI shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAjbBdcCgReZl7zzH1CFBIKmrp0vWEvJTXj45oehxFBKY shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAjBhxH7zO3GxFVNz2RyDpQ_kor2ZwcA2y5uNrqAni7Hs shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAJNk9Adel5ZL_obnhLDGkY-qG4hNbaf-hXYSUVdXYCXk shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAjU8NQkNkZzj1gFmMWMeQYUNQ-ra1htCS0AY9i_ZqLRk shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAK9rbT2gKUDSBZJh-A8lBqyDXK-W_OzDwa3t1ZcUuzIs shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAkEDrfskeaKHb1aVTJoc3vJtGBwpfZtr5uY4FUNBXcIA shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAkGkS11L6N98dfXfozXq1WEEN1Jr_GjxIfMJ8ij_P56Q shows some issues: [Nanopub creation time is older than one hour., Nanopub has no types.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAkHP_allZHO4pCNstp_1wbeACkxd1bqoew9hrI8m9Sds shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Verification of nanopub https://w3id.org/np/RAkIB_omKqnMztZT7KqWvovucbR2E7Z0XtpurFl1I15GU shows some issues: [Nanopub creation time is older than one hour.]
+[main] WARN org.nanopub.extra.server.PublishNanopub - Registry https://registry.knowledgepixels.com/ rejected RAkIB_omKqnMztZT7KqWvovucbR2E7Z0XtpurFl1I15GU with HTTP 429 Nanopub https://w3id.org/np/RAkIB_omKqnMztZT7KqWvovucbR2E7Z0XtpurFl1I15GU rejected: pubkey 35ddb6660f837e89eb2e47e21e8de5b437d21febfb98cd2eade1960e0c08bb23 is not approved on this registry and the ...
+[main] WARN org.nanopub.extra.server.PublishNanopub - Registry https://registry.knowledgepixels.com/ rejected RAkIB_omKqnMztZT7KqWvovucbR2E7Z0XtpurFl1I15GU with HTTP 429 Nanopub https://w3id.org/np/RAkIB_omKqnMztZT7KqWvovucbR2E7Z0XtpurFl1I15GU rejected: pubkey 35ddb6660f837e89eb2e47e21e8de5b437d21febfb98cd2eade1960e0c08bb23 is not approved on this registry and the ...
+[main] WARN org.nanopub.extra.server.PublishNanopub - Registry https://registry.knowledgepixels.com/ rejected RAkIB_omKqnMztZT7KqWvovucbR2E7Z0XtpurFl1I15GU with HTTP 429 Nanopub https://w3id.org/np/RAkIB_omKqnMztZT7KqWvovucbR2E7Z0XtpurFl1I15GU rejected: pubkey 35ddb6660f837e89eb2e47e21e8de5b437d21febfb98cd2eade1960e0c08bb23 is not approved on this registry and the ...
+[main] WARN org.nanopub.extra.server.PublishNanopub - Registry https://registry.knowledgepixels.com/ rejected RAkIB_omKqnMztZT7KqWvovucbR2E7Z0XtpurFl1I15GU with HTTP 429 Nanopub https://w3id.org/np/RAkIB_omKqnMztZT7KqWvovucbR2E7Z0XtpurFl1I15GU rejected: pubkey 35ddb6660f837e89eb2e47e21e8de5b437d21febfb98cd2eade1960e0c08bb23 is not approved on this registry and the ...
+[main] WARN org.nanopub.extra.server.PublishNanopub - Registry https://registry.knowledgepixels.com/ answered HTTP 429 for RAkIB_omKqnMztZT7KqWvovucbR2E7Z0XtpurFl1I15GU on all 4 attempts; trying the next registry
+[main] ERROR org.nanopub.extra.server.PublishNanopub - Failed to publish nanopub https://w3id.org/np/RAkIB_omKqnMztZT7KqWvovucbR2E7Z0XtpurFl1I15GU
+java.lang.RuntimeException: Failed to publish nanopublication https://w3id.org/np/RAkIB_omKqnMztZT7KqWvovucbR2E7Z0XtpurFl1I15GU to any registry. Registries tried: https://registry.knowledgepixels.com/. Last failure: https://registry.knowledgepixels.com/: HTTP 429 Nanopub https://w3id.org/np/RAkIB_omKqnMztZT7KqWvovucbR2E7Z0XtpurFl1I15GU rejected: pubkey 35ddb6660f837e89eb2e47e21e8de5b437d21febfb98cd2eade1960e0c08bb23 is not approved on this registry and the ...
+	at org.nanopub.extra.server.PublishNanopub.publishNanopub(PublishNanopub.java:434)
+	at org.nanopub.extra.server.PublishNanopub.publishNanopub(PublishNanopub.java:324)
+	at org.nanopub.extra.server.PublishNanopub.processNanopub(PublishNanopub.java:271)
+	at org.nanopub.extra.server.PublishNanopub.lambda$run$0(PublishNanopub.java:210)
+	at org.nanopub.MultiNanopubRdfHandler.finishAndReset(MultiNanopubRdfHandler.java:169)
+	at org.nanopub.MultiNanopubRdfHandler.handleStatement(MultiNanopubRdfHandler.java:119)
+	at org.eclipse.rdf4j.rio.trig.TriGParser.reportStatement(TriGParser.java:248)
+	at org.eclipse.rdf4j.rio.turtle.TurtleParser.parseObject(TurtleParser.java:454)
+	at org.eclipse.rdf4j.rio.turtle.TurtleParser.parseObjectList(TurtleParser.java:375)
+	at org.eclipse.rdf4j.rio.turtle.TurtleParser.parsePredicateObjectList(TurtleParser.java:348)
+	at org.eclipse.rdf4j.rio.trig.TriGParser.parseTriples(TriGParser.java:236)
+	at org.eclipse.rdf4j.rio.trig.TriGParser.parseGraph(TriGParser.java:163)
+	at org.eclipse.rdf4j.rio.trig.TriGParser.parseStatement(TriGParser.java:115)
+	at org.eclipse.rdf4j.rio.turtle.TurtleParser.parse(TurtleParser.java:165)
+	at org.nanopub.MultiNanopubRdfHandler.process(MultiNanopubRdfHandler.java:79)
+	at org.nanopub.MultiNanopubRdfHandler.process(MultiNanopubRdfHandler.java:55)
+	at org.nanopub.MultiNanopubRdfHandler.process(MultiNanopubRdfHandler.java:71)
+	at org.nanopub.extra.server.PublishNanopub.run(PublishNanopub.java:206)
+	at org.nanopub.extra.server.PublishNanopub.main(PublishNanopub.java:69)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at org.nanopub.Run.run(Run.java:159)
+	at org.nanopub.Run.main(Run.java:44)
+Failed to publish nanopublication https://w3id.org/np/RAkIB_omKqnMztZT7KqWvovucbR2E7Z0XtpurFl1I15GU to any registry. Registries tried: https://registry.knowledgepixels.com/. Last failure: https://registry.knowledgepixels.com/: HTTP 429 Nanopub https://w3id.org/np/RAkIB_omKqnMztZT7KqWvovucbR2E7Z0XtpurFl1I15GU rejected: pubkey 35ddb6660f837e89eb2e47e21e8de5b437d21febfb98cd2eade1960e0c08bb23 is not approved on this registry and the ...
+[main] ERROR org.nanopub.extra.server.PublishNanopub - Failed to publish nanopubs from C:\DIO\NANO\repair-v6\final-test-publish\production-release-bundle\06-components-185.trig
+FAILED TO PUBLISH NANOPUBS
+95 nanopubs published at https://registry.knowledgepixels.com/
+BATCH INCOMPLETE: stopped at C:\DIO\NANO\repair-v6\final-test-publish\production-release-bundle\06-components-185.trig, at nanopub https://w3id.org/np/RAkIB_omKqnMztZT7KqWvovucbR2E7Z0XtpurFl1I15GU; 95 nanopubs published before that, the rest was not

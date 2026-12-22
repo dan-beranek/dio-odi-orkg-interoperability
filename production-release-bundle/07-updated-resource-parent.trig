@@ -1,0 +1,79 @@
+@prefix this: <https://w3id.org/np/RA2wy71rU7U62D6vggAQH5EEijfELnO0gjLCRt6YKDMEs> .
+@prefix sub: <https://w3id.org/np/RA2wy71rU7U62D6vggAQH5EEijfELnO0gjLCRt6YKDMEs/> .
+@prefix ns5: <http://www.nanopub.org/nschema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns2: <https://orkg.org/predicate/wikidata:> .
+@prefix ns1: <https://orkg.org/predicate/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix ns4: <https://w3id.org/np/o/ntemplate/> .
+@prefix ns3: <https://orkg.org/predicate/SCHEMAORG:> .
+@prefix npx: <http://purl.org/nanopub/x/> .
+
+sub:Head {
+  this: a ns5:Nanopublication;
+    ns5:hasAssertion sub:assertion;
+    ns5:hasProvenance sub:provenance;
+    ns5:hasPublicationInfo sub:pubinfo .
+}
+
+sub:assertion {
+  <https://orkg.org/resource/R2001008> ns1:HAS_VENUE <https://orkg.org/resource/R75082>;
+    ns1:P121000 <https://orkg.org/resource/R2000442>, <https://orkg.org/resource/R2000463>,
+      <https://orkg.org/resource/R2000464>, <https://orkg.org/resource/R2000465>, <https://orkg.org/resource/R2000467>,
+      <https://orkg.org/resource/R2000468>, <https://orkg.org/resource/R2000472>, <https://orkg.org/resource/R2000482>,
+      <https://orkg.org/resource/R2000514>, <https://orkg.org/resource/R2000518>, <https://orkg.org/resource/R2000520>,
+      <https://orkg.org/resource/R2000521>, <https://orkg.org/resource/R2000522>, <https://orkg.org/resource/R2000524>,
+      <https://orkg.org/resource/R2001011>, <https://orkg.org/resource/R2001012>, <https://orkg.org/resource/R2001014>,
+      <https://orkg.org/resource/R2001015>, <https://orkg.org/resource/R2001016>, <https://orkg.org/resource/R2001017>,
+      <https://orkg.org/resource/R2001018>, <https://orkg.org/resource/R2001019>, <https://orkg.org/resource/R2001020>,
+      <https://orkg.org/resource/R2001021>, <https://orkg.org/resource/R2001022>, <https://orkg.org/resource/R2001023>,
+      <https://orkg.org/resource/R2001024>, <https://orkg.org/resource/R2001025>, <https://orkg.org/resource/R2001026>,
+      <https://orkg.org/resource/R2001027>, <https://orkg.org/resource/R2001028>, <https://orkg.org/resource/R2001029>,
+      <https://orkg.org/resource/R2001030>, <https://orkg.org/resource/R2001031>, <https://orkg.org/resource/R2001032>,
+      <https://orkg.org/resource/R2001033>, <https://orkg.org/resource/R2001051>;
+    ns1:P15001 <https://orkg.org/resource/R2000441>, <https://orkg.org/resource/R2001010>;
+    ns1:P26 "10.48550/arXiv.2610.37407";
+    ns1:P29 "2026"^^xsd:integer;
+    ns1:P30 <https://orkg.org/resource/R133>;
+    ns1:P31 <https://orkg.org/resource/R2001046>;
+    ns3:version "v2";
+    ns1:hasAuthors <https://orkg.org/resource/R2001009>;
+    ns1:hasSubject <https://orkg.org/resource/R2000483>, <https://orkg.org/resource/R2000484>,
+      <https://orkg.org/resource/R2000493>, <https://orkg.org/resource/R2000496>, <https://orkg.org/resource/R2000501>,
+      <https://orkg.org/resource/R2000504>, <https://orkg.org/resource/R2000505>, <https://orkg.org/resource/R2000506>,
+      <https://orkg.org/resource/R2000507>, <https://orkg.org/resource/R2000508>, <https://orkg.org/resource/R2000509>,
+      <https://orkg.org/resource/R2000526>, <https://orkg.org/resource/R2000527>, <https://orkg.org/resource/R2000528>,
+      <https://orkg.org/resource/R2000529>, <https://orkg.org/resource/R2000530>, <https://orkg.org/resource/R2000531>,
+      <https://orkg.org/resource/R2000532>, <https://orkg.org/resource/R2001034>, <https://orkg.org/resource/R2001035>,
+      <https://orkg.org/resource/R2001036>, <https://orkg.org/resource/R2001037>, <https://orkg.org/resource/R2001038>,
+      <https://orkg.org/resource/R2001039>, <https://orkg.org/resource/R2001040>, <https://orkg.org/resource/R2001041>;
+    ns1:url "https://arxiv.org/abs/2610.37407v2"^^xsd:anyURI;
+    ns2:P50 <https://orkg.org/resource/R2000438>;
+    ns2:P577 "2026-11-05"^^xsd:date .
+}
+
+sub:provenance {
+  sub:assertion dcterms:source <https://vocab.danielberanek.cz/exports/orkg-dio-odi-interop/2.0.0>,
+      <https://w3id.org/np/RA5BWitevklsWfU2FYqeKJh2D_XKbGJEEYGQS-AYZWArM>, <https://w3id.org/np/RABvgUJnzc62uDffYooxDXioq9VXW8xaMa0Nff-cakGmw>;
+    prov:wasDerivedFrom <https://orkg.org/resource/R2001008> .
+}
+
+sub:pubinfo {
+  this: dcterms:created "2026-12-20T03:54:37+00:00"^^xsd:dateTime;
+    dcterms:creator <https://orcid.org/0009-0004-0050-0264>;
+    dcterms:hasPart <https://w3id.org/np/RA5BWitevklsWfU2FYqeKJh2D_XKbGJEEYGQS-AYZWArM>,
+      <https://w3id.org/np/RABvgUJnzc62uDffYooxDXioq9VXW8xaMa0Nff-cakGmw>;
+    dcterms:identifier this:;
+    dcterms:title "ORKG resource: Constraining the Commit Boundary: A DIO/ODI-Informed Authorization Guardrail for Agentic Entity Resolution";
+    ns4:wasCreatedFromProvenanceTemplate <https://w3id.org/np/RAMaRtNXM-hTqMHL9wIm1k_c0swG5dMQJruD5vTWHGCfY>;
+    ns4:wasCreatedFromPubinfoTemplate <https://w3id.org/np/RA-N4_kFxcruvBTlo1yJv29E4SLOXsx5KO_th69PprMrA>,
+      <https://w3id.org/np/RAtbgPn8JoTDsGGh5x0ibjn3KIeYQH6YjM8I268aAhBSU>;
+    ns4:wasCreatedFromTemplate <https://w3id.org/np/RAzYLZw1T8UbLQBPSNxgmMzVnS_pB2Wj4tpuwr7P0vwRI> .
+  
+  sub:sig npx:hasAlgorithm "RSA";
+    npx:hasPublicKey "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAst3nllSbYoyhQmkZLQUcZLOGPLCsTay0W83tHr9t0HwYtuqR+IlosJmFG0rSYZB3e3NxDQpC3ifiKpiyESIBI2fl/RbSt5Hr1Js/+kqhSwizK5R8ppeF7ZmutnofBjDUZi1ywhvLWZRZhKaoDU4ezHYHuEwoaa51wWkGnv1C30xUnhcK3/+TgXmmny2gc9LLHN2CZFRErD5KHZTB+TyngeKY+B/ni0U7kNoQfkMmRAxh76Z5KQcr3H9lbQgq6T+B58bcBs8Tkd/KJrKPqC8USK1Q2fdz3ZbLni6+whPe+YJa5ID3ok1g9nAmBW6Qk5AhGslUWmstkdk/C8UtyOBoHQIDAQAB";
+    npx:hasSignature "eqcQqQP6G9Ovf//84k7qh99znV5gg+uP3lTFsXsuWkwAJeN/66MIlmrjXuzSeopWbcvCYP+bW8soPmETop6ygyPRWtoyVJBMo6DPypnBPfkl4aJUhIV/veizX4mf+ISxBQDfj9sSDkDMPagHTpw/SMGQ7kcrYqL8/m+26dEPh7lO1YLMAxVvl1XYy2Ivu6GCCg9SUXbjQeYNZthXx+wLLIQB9RQWHNiqOZDGDpWXfalNGG1bCt3dusguC9tRVCoi5D+c+0zsQLDdjyZ8iO2Uc2jexnGJI/oJOOCGYy1P9YbhkkPsFBYHH419y2RWNVQktT+fSqHOLCnqXnPBmFEgkA==";
+    npx:hasSignatureTarget this:;
+    npx:signedBy <https://orcid.org/0009-0004-0050-0264> .
+}
