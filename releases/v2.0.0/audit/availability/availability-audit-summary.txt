@@ -1,0 +1,13 @@
+DIO/ODI production release availability audit
+Audit UTC: 2026-12-22T00:43:42.8160953+00:00
+Registry: https://registry.knowledgepixels.com
+Dataset root: RAogKyqtOaCk8q-gKTZ2gGWC3He4Q_RgVuAWz0vJbutvs
+Resource parent: RA2wy71rU7U62D6vggAQH5EEijfELnO0gjLCRt6YKDMEs
+Expected components: 185
+Expected hasPart items: 186
+Actual hasPart items: 186
+Inventory comparison: PASS
+Public retrieval PASS: 186 / 186
+Public retrieval FAIL: 0
+CSV report: releases/v2.0.0/audit/availability/availability-audit-186.csv
+Root snapshot: releases/v2.0.0/audit/availability/dataset-root-public-snapshot.trig

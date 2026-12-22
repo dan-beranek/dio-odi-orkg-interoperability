@@ -1,0 +1,63 @@
+@prefix this: <https://w3id.org/np/RAzYLZw1T8UbLQBPSNxgmMzVnS_pB2Wj4tpuwr7P0vwRI> .
+@prefix sub: <https://w3id.org/np/RAzYLZw1T8UbLQBPSNxgmMzVnS_pB2Wj4tpuwr7P0vwRI/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix nt: <https://w3id.org/np/o/ntemplate/> .
+@prefix npx: <http://purl.org/nanopub/x/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix orcid: <https://orcid.org/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+sub:Head {
+  this: a np:Nanopublication;
+    np:hasAssertion sub:assertion;
+    np:hasProvenance sub:provenance;
+    np:hasPublicationInfo sub:pubinfo .
+}
+
+sub:assertion {
+  sub:objectValue a nt:ValuePlaceholder;
+    rdfs:label "object value of an assertion triple (IRI or literal)" .
+  
+  sub:predicateValue a nt:ExternalUriPlaceholder;
+    rdfs:label "predicate IRI of an assertion triple" .
+  
+  sub:subjectValue a nt:ExternalUriPlaceholder;
+    rdfs:label "subject IRI of an assertion triple" .
+  
+  sub:templateVersion a nt:AssertionTemplate;
+    dct:description "A generic, repeatable RDF triple pattern for DIO/ODI knowledge records. Each assertion triple is represented without changing its subject, predicate, or object. Subjects and predicates are existing IRIs; objects may be IRIs or literals. The template is intentionally neutral about domain classes and predicates so that it can preserve heterogeneous ORKG-derived assertions without inventing ontology equivalences or collapsing record categories.";
+    rdfs:label "DIO/ODI generic RDF assertion";
+    nt:hasStatement sub:tripleStatement;
+    nt:hasTag "DIO/ODI" .
+  
+  sub:tripleStatement a nt:RepeatableStatement;
+    rdf:object sub:objectValue;
+    rdf:predicate sub:predicateValue;
+    rdf:subject sub:subjectValue .
+}
+
+sub:provenance {
+  sub:assertion prov:wasAttributedTo orcid:0009-0004-0050-0264 .
+}
+
+sub:pubinfo {
+  orcid:0009-0004-0050-0264 foaf:name "Daniel BerĂˇnek" .
+  
+  this: dct:created "2026-12-20T01:00:46.785+01:00"^^xsd:dateTime;
+    dct:creator orcid:0009-0004-0050-0264;
+    npx:embeds sub:templateVersion;
+    rdfs:label "DIO/ODI generic RDF assertion template";
+    nt:wasCreatedFromProvenanceTemplate <https://w3id.org/np/RA7lSq6MuK_TIC6JMSHvLtee3lpLoZDOqLJCLXevnrPoU>;
+    nt:wasCreatedFromPubinfoTemplate <https://w3id.org/np/RA-N4_kFxcruvBTlo1yJv29E4SLOXsx5KO_th69PprMrA>;
+    nt:wasCreatedFromTemplate <https://w3id.org/np/RAsEoQ5QFfOrL2tyKa2QHSa9YT7EjeInw-35SXfVYFC8Y/templateVersion> .
+  
+  sub:sig npx:hasAlgorithm "RSA";
+    npx:hasPublicKey "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAst3nllSbYoyhQmkZLQUcZLOGPLCsTay0W83tHr9t0HwYtuqR+IlosJmFG0rSYZB3e3NxDQpC3ifiKpiyESIBI2fl/RbSt5Hr1Js/+kqhSwizK5R8ppeF7ZmutnofBjDUZi1ywhvLWZRZhKaoDU4ezHYHuEwoaa51wWkGnv1C30xUnhcK3/+TgXmmny2gc9LLHN2CZFRErD5KHZTB+TyngeKY+B/ni0U7kNoQfkMmRAxh76Z5KQcr3H9lbQgq6T+B58bcBs8Tkd/KJrKPqC8USK1Q2fdz3ZbLni6+whPe+YJa5ID3ok1g9nAmBW6Qk5AhGslUWmstkdk/C8UtyOBoHQIDAQAB";
+    npx:hasSignature "dPOmj0pikS9gxTI+gajrYY8W4yJk3S+rQAom/hTDsx94INShqjFOdh5veG/Ltd4vWi50HiwPoVo8uSUZoMLrpE78+2VnZLhNETYEHN2PKFvEIYrFkQFdvyU8kT1rUIEgzrnjPUHUBKPr4zGaeERA8Ig7KW2qR8TAc26gWvsTVAuU4NufuSzmHEUAkpo0c5u/GQVRi/N/hNGFQ5y77yKu27z+QEp6jyVoAgtOtFYDondf/rt2rKSJhujMwl/BobYPJfvx8JjfMM2bXExCclvSZEa2uMLAqX2j+25h5Ap1YpYKvwYY763CH4Zats1g5Z2Wbc60hspYSRqb1LAeXbyqkg==";
+    npx:hasSignatureTarget this:;
+    npx:signedBy orcid:0009-0004-0050-0264 .
+}

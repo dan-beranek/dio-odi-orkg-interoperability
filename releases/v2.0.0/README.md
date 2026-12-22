@@ -1,15 +1,17 @@
-# Release 2.0.0
+# DIO/ODI ORKG Interoperability Export — Release 2.0.0
 
 **Release date:** 2026-12-22  
-**Status:** Published to the production Knowledge Pixels Nanopublication Registry.
+**Status:** Published to the production Knowledge Pixels Nanopublication Registry.  
+**Zenodo:** Not yet archived; DOI and Concept DOI will be added after deposit.
 
-## Entry points
+## 1. Public entry points
 
 - Dataset root: https://registry.knowledgepixels.com/np/RAogKyqtOaCk8q-gKTZ2gGWC3He4Q_RgVuAWz0vJbutvs
 - Resource parent: https://registry.knowledgepixels.com/np/RA2wy71rU7U62D6vggAQH5EEijfELnO0gjLCRt6YKDMEs
 - Dataset export URI: https://vocab.danielberanek.cz/exports/orkg-dio-odi-interop/2.0.0
+- Production registry: https://registry.knowledgepixels.com/
 
-## Published inventory
+## 2. Published inventory
 
 The dataset root lists 186 `dcterms:hasPart` items:
 
@@ -17,52 +19,72 @@ The dataset root lists 186 `dcterms:hasPart` items:
 - 6 supporting shards;
 - 1 resource parent.
 
-Five publication templates were also published as registry infrastructure dependencies. They are not counted among the 186 dataset `hasPart` items.
+Five publication templates were separately published as registry infrastructure dependencies. They are not counted among the 186 `hasPart` items. Including the five templates and the dataset root itself, the full production publication sequence contains 192 nanopublications.
 
-## Publication sequence
+## 3. File map
 
-1. Five publication templates.
-2. 185 component nanopublications (179 main components and 6 supporting shards).
-3. Updated resource parent.
-4. Dataset root.
+### `nanopublications/`
 
-The dataset root was published after its resource parent.
+- `components-185.trig` — original 185-component collection.
+- `resource-parent.trig` — updated ORKG resource parent.
+- `dataset-root.trig` — dataset root.
+- `haspart-collection-186.trig` — combined collection of the 185 components and resource parent; excludes the dataset root.
+- `templates/` — five published assertion, provenance and custom Pubinfo templates.
 
-## Public availability and inventory audit
+### `manifests/`
+
+- `production-release-manifest.csv` — inventory of the 192 published nanopublications, with Trusty identifiers, triple counts, statuses and publication batches.
+- `preflight-manifest.csv` — pre-publication signature, size, triple-count and source-file inventory. Local absolute paths have been reduced to source filenames.
+
+### `audit/availability/`
+
+- `availability-audit-186.csv` — one row per `hasPart` nanopublication and its public retrieval result.
+- `availability-audit-summary.txt` — audit parameters and aggregate result.
+- `dataset-root-public-snapshot.trig` — TriG snapshot retrieved from the public registry during the audit.
+
+### `audit/preflight/`
+
+- `production-preflight-details.txt` — detailed CLI preflight output for the 192 publication records; machine-local source paths have been reduced to filenames.
+- `template-compliance-components.txt` — template-compliance results for the 185 components.
+- `template-compliance-root.txt` — template-compliance result for the dataset root.
+
+### `audit/signatures/`
+
+- `components-resumed-90-signature-check.txt` — verbose signature and Trusty URI check for the 90 records resumed after registry key approval.
+
+### `audit/publication/`
+
+- `templates-publish.log` — publication and retrieval log for the five templates; local machine paths have been reduced to filenames.
+- `components-first-batch-partial.log` — first component-batch attempt. It records the initial 95 successful publications and the registry approval rejection that stopped the batch. The remaining 90 were subsequently published in a separate successful batch.
+- `components-resumed-90.stdout` and `components-resumed-90.stderr` — output and warnings for the successful resumed component batch.
+- `resource-parent.stdout` and `resource-parent.stderr` — resource-parent publication output.
+- `dataset-root.stdout` and `dataset-root.stderr` — dataset-root publication output.
+
+## 4. Public availability and inventory audit
 
 An audit run on 2026-12-22 compared the 185 local component identifiers and the local resource-parent identifier against the public dataset root's `dcterms:hasPart` list. The sets matched exactly: 186 expected items and 186 listed items.
 
 The audit then retrieved every `hasPart` nanopublication separately from the production registry using its TriG endpoint:
 
-- HTTP retrieval and basic content check: 186/186 PASS;
-- failed retrievals: 0;
-- inventory comparison: PASS.
+- HTTP retrieval and basic content check: **186/186 PASS**;
+- failed retrievals: **0**;
+- inventory comparison: **PASS**.
 
 The audit checked HTTP 200, presence of the expected nanopublication URI in the response, and basic TriG-like content. It was an availability and inventory audit, not a fresh cryptographic verification of all 186 retrieved representations.
 
-## Audit evidence files
+## 5. Known validation notices
 
-The local release process generated these files under the production release bundle:
-
-- `availability-audit-186.csv`
-- `availability-audit-summary.txt`
-- `dataset-root-audit-copy.trig`
-
-They still need to be copied into this repository from the local release bundle. Their absence here does not invalidate the recorded audit result, but they are required to make the audit independently reproducible from this repository.
-
-## Known validation notices
-
-During nanopublication checking and publication, non-fatal notices were reported for:
+The CLI reported non-fatal notices for:
 
 - creation timestamps older than one hour;
 - missing nanopublication types on some records;
-- missing assertion/provenance template declarations on six support shards.
+- missing assertion/provenance template declarations on six supporting shards.
 
-The CLI reported valid signatures and Trusty URIs for the checked local records. The publication commands returned success for all submitted batches. The notices above were not treated as signature failures.
+These notices were not signature failures. The locally checked records had valid signatures and Trusty URIs, and the registry accepted the publication batches.
 
-## Immutable identifiers
+## 6. Immutable identifiers
 
 - Dataset root: `RAogKyqtOaCk8q-gKTZ2gGWC3He4Q_RgVuAWz0vJbutvs`
 - Resource parent: `RA2wy71rU7U62D6vggAQH5EEijfELnO0gjLCRt6YKDMEs`
 
-Do not regenerate or modify these published nanopublications under the same release identifier. Semantic or structural corrections that require new nanopublication identifiers must be published as a separately documented release.
+Do not regenerate or modify these published nanopublications under the same release label. Semantic or structural corrections that require new nanopublication identifiers must be published as a separately documented release.
