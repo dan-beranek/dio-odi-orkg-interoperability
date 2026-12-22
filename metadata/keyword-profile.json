@@ -1,0 +1,90 @@
+{
+  "profile_id": "orkg-interoperability-export-v2.0.0",
+  "status": "release-specific-derived-profile",
+  "status_note": "No corresponding surface_profiles entry exists in the source keyword registry version 2.13.6. This file records the release-specific projection and does not claim that the profile has been registered as a canonical-approved surface profile upstream.",
+  "target": {
+    "title": "DIO/ODI ORKG Interoperability Export",
+    "version": "2.0.0",
+    "repository": "https://github.com/dan-beranek/dio-odi-orkg-interoperability"
+  },
+  "source_registry": {
+    "url": "https://github.com/dan-beranek/dio-odi-reference-model/blob/main/metadata/keywords.json",
+    "registry_version": "2.13.6",
+    "status": "canonical-approved",
+    "approved_on": "2026-12-17",
+    "export_policy": "Concatenate active chunks in C0-C6 order; preserve term order inside each chunk; omit inactive terms; deduplicate case-insensitively without reordering. C0 is complete. C1 is an explicit ordered selection."
+  },
+  "chunks": {
+    "C0_identity_invariant": "all",
+    "C1_reconstruction_environments": [
+      "knowledge graphs"
+    ],
+    "C2_work_positioning": [
+      "ORKG interoperability export",
+      "Open Research Knowledge Graph (ORKG)",
+      "nanopublication dataset",
+      "registry interoperability"
+    ],
+    "C3_reconstruction_mechanics": [
+      "referential continuity",
+      "semantic coherence"
+    ],
+    "C4_semantic_connectome": "none",
+    "C5_failures_robustness": [],
+    "C6_machine_readable_representation": [
+      "RDF",
+      "semantic web",
+      "linked data",
+      "knowledge representation",
+      "semantic interoperability",
+      "provenance",
+      "stable concept URIs"
+    ]
+  },
+  "resolved_keywords": [
+    "Digital Identity Optimization",
+    "DIO",
+    "Ontology of Digital Identity",
+    "ODI",
+    "digital identity",
+    "identity reconstruction",
+    "knowledge graphs",
+    "ORKG interoperability export",
+    "Open Research Knowledge Graph (ORKG)",
+    "nanopublication dataset",
+    "registry interoperability",
+    "referential continuity",
+    "semantic coherence",
+    "RDF",
+    "semantic web",
+    "linked data",
+    "knowledge representation",
+    "semantic interoperability",
+    "provenance",
+    "stable concept URIs"
+  ],
+  "term_rationales": {
+    "knowledge graphs": "The dataset is an export of ORKG records and is distributed through a nanopublication knowledge-graph registry; this is the relevant reconstruction environment.",
+    "ORKG interoperability export": "Identifies the specific versioned export being described.",
+    "Open Research Knowledge Graph (ORKG)": "Names the source knowledge graph whose records are represented in this dataset.",
+    "nanopublication dataset": "The exported components, parent and root are published as nanopublications and supplied as TriG.",
+    "registry interoperability": "The dataset connects ORKG material with external vocabulary and registry records.",
+    "referential continuity": "Stable nanopublication and vocabulary URIs preserve references across the exported components and external registry links.",
+    "semantic coherence": "The export's purpose includes coherent representation and linking of DIO/ODI records across the source graph and external registries.",
+    "RDF": "The nanopublication package is represented as RDF in TriG serialization.",
+    "semantic web": "The dataset uses web-resolvable semantic identifiers and RDF-based publication.",
+    "linked data": "The records connect resolvable identifiers and related resources across registries.",
+    "knowledge representation": "The export packages structured DIO/ODI research and registry assertions as machine-readable graph data.",
+    "semantic interoperability": "The export's purpose is to make DIO/ODI research records interoperable with ORKG and external registries.",
+    "provenance": "The release includes provenance assertions, publication manifests and audit evidence.",
+    "stable concept URIs": "The dataset links to canonical DIO/ODI vocabulary and nanopublication identifiers."
+  },
+  "projection": {
+    "exported_to": [
+      "CITATION.cff",
+      ".zenodo.json"
+    ],
+    "order_preserved": true,
+    "manual_subsetting": false
+  }
+}
