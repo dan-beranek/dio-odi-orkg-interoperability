@@ -76,6 +76,14 @@ The dataset root is the recommended entry point for navigating the release.
 
 The [DIO/ODI Reference Model repository](https://github.com/dan-beranek/dio-odi-reference-model) remains the source for the broader reference model, vocabulary and related application mappings. This repository has a narrower scope: it identifies and archives the ORKG interoperability export as a distinct research dataset. Use of DIO/ODI vocabulary does not make this export identical to the Reference Model or its software archive.
 
+## Metadata and archival
+
+- [`.zenodo.json`](.zenodo.json) supplies the dataset metadata used by Zenodo when archiving a GitHub release.
+- [`CITATION.cff`](CITATION.cff) supplies citation metadata for GitHub's citation interface.
+- [`metadata/keyword-profile.json`](metadata/keyword-profile.json) documents the release-specific keyword projection derived under the DIO/ODI canonical keyword policy (source registry version 2.13.6). It is explicitly identified as a release-specific profile, not as an already registered canonical surface profile.
+
+When both `.zenodo.json` and `CITATION.cff` are present, Zenodo uses `.zenodo.json` for GitHub/GitLab release archiving and ignores `CITATION.cff` for that ingest. GitHub can still use `CITATION.cff` for repository citation.
+
 ## Citation
 
 Until a Zenodo record is created, cite the versioned dataset root and this repository. A Zenodo DOI and Concept DOI will be added after archival publication.
