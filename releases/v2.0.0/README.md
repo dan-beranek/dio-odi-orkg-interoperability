@@ -2,7 +2,8 @@
 
 **Release date:** 2026-12-22  
 **Status:** Published to the production Knowledge Pixels Nanopublication Registry.  
-**Zenodo:** Not yet archived; DOI and Concept DOI will be added after deposit.
+**Zenodo version 2.0.0:** [10.5281/zenodo.25531079](https://doi.org/10.5281/zenodo.25531079)  
+**Concept DOI (all versions):** [10.5281/zenodo.25531078](https://doi.org/10.5281/zenodo.25531078)
 
 ## 1. Public entry points
 
