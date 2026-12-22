@@ -54,8 +54,7 @@ Five publication templates were separately published as registry infrastructure 
 
 ### `audit/publication/`
 
-- `templates-publish.log` — publication and retrieval log for the five templates; local machine paths have been reduced to filenames.
-- `components-first-batch-partial.log` — first component-batch attempt. It records the initial 95 successful publications and the registry approval rejection that stopped the batch. The remaining 90 were subsequently published in a separate successful batch.
+- `initial-production-publish-sequence.log` — initial publication sequence: all five templates were published, followed by the first component-batch attempt. That attempt published 95 components before the registry rejected the next nanopublication because the signing key had not yet been approved. The remaining 90 components were subsequently published in a separate successful batch. Local machine paths have been reduced to filenames.
 - `components-resumed-90.stdout` and `components-resumed-90.stderr` — output and warnings for the successful resumed component batch.
 - `resource-parent.stdout` and `resource-parent.stderr` — resource-parent publication output.
 - `dataset-root.stdout` and `dataset-root.stderr` — dataset-root publication output.
