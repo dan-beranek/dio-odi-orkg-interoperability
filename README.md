@@ -8,6 +8,8 @@ This repository is the archival home for the **DIO/ODI ORKG Interoperability Exp
 
 **Release:** `2.0.0`  
 **Release date:** 2026-12-22  
+**Zenodo record (version 2.0.0):** [10.5281/zenodo.25531079](https://doi.org/10.5281/zenodo.25531079)  
+**Concept DOI (all versions):** [10.5281/zenodo.25531078](https://doi.org/10.5281/zenodo.25531078)  
 **Production registry:** [Knowledge Pixels Nanopublication Registry](https://registry.knowledgepixels.com/)  
 **Dataset root:** [Open nanopublication](https://registry.knowledgepixels.com/np/RAogKyqtOaCk8q-gKTZ2gGWC3He4Q_RgVuAWz0vJbutvs)  
 **Resource parent:** [Open nanopublication](https://registry.knowledgepixels.com/np/RA2wy71rU7U62D6vggAQH5EEijfELnO0gjLCRt6YKDMEs)  
@@ -86,12 +88,14 @@ When both `.zenodo.json` and `CITATION.cff` are present, Zenodo uses `.zenodo.js
 
 ## Citation
 
-Until a Zenodo record is created, cite the versioned dataset root and this repository. A Zenodo DOI and Concept DOI will be added after archival publication.
+The v2.0.0 dataset is archived on Zenodo. Cite the version-specific DOI for this release, or the Concept DOI when referring to the dataset across versions.
 
-**Provisional citation**
+**Versioned citation (v2.0.0)**
 
-Beránek, D. (2026). *DIO/ODI ORKG Interoperability Export* (Version 2.0.0) [Dataset]. Knowledge Pixels Nanopublication Registry. https://w3id.org/np/RAogKyqtOaCk8q-gKTZ2gGWC3He4Q_RgVuAWz0vJbutvs
+Beránek, D. (2026). *DIO/ODI ORKG Interoperability Export* (Version 2.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25531079
+
+**Cite all versions:** https://doi.org/10.5281/zenodo.25531078
 
 ## Licence
 
-The intended dataset licence is **Creative Commons Attribution 4.0 International (CC BY 4.0)**, subject to the licensing and attribution terms applicable to each included source record. The release does not claim that third-party source material is relicensed where its original terms differ.
+The Zenodo v2.0.0 deposit is published under **Creative Commons Attribution 4.0 International (CC BY 4.0)** for the original and curated contributions in the deposit. Third-party material, where included or referenced, remains subject to its own applicable rights and licence terms.
