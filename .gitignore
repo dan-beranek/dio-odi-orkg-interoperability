@@ -1,0 +1,15 @@
+# Signing material and credentials
+*.key
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+.env
+.env.*
+
+# Local Java and nanopub temporary files
+*.tmp
+*.log
+*.out
+*.err
