@@ -4,7 +4,7 @@
   "publication_date": "2026-12-22",
   "version": "2.0.0",
   "access_right": "open",
-  "license": "cc-by-4.0",
+  "license": "CC-BY-4.0",
   "language": "eng",
   "creators": [
     {
@@ -40,7 +40,8 @@
     {
       "identifier": "https://w3id.org/np/RAogKyqtOaCk8q-gKTZ2gGWC3He4Q_RgVuAWz0vJbutvs",
       "relation": "isSupplementTo",
-      "resource_type": "dataset"
+      "resource_type": "dataset",
+      "scheme": "url"
     }
   ]
 }
