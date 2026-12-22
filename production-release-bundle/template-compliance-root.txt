@@ -1,6 +1,0 @@
-COMPLIES: https://w3id.org/np/RAogKyqtOaCk8q-gKTZ2gGWC3He4Q_RgVuAWz0vJbutvs
-  assertion template: https://w3id.org/np/RAzYLZw1T8UbLQBPSNxgmMzVnS_pB2Wj4tpuwr7P0vwRI
-  provenance template: https://w3id.org/np/RAMaRtNXM-hTqMHL9wIm1k_c0swG5dMQJruD5vTWHGCfY
-  pubinfo template: https://w3id.org/np/RA-N4_kFxcruvBTlo1yJv29E4SLOXsx5KO_th69PprMrA
-  pubinfo template: https://w3id.org/np/RAtbgPn8JoTDsGGh5x0ibjn3KIeYQH6YjM8I268aAhBSU
-Summary: 1 checked; 1 comply; 0 do not comply
