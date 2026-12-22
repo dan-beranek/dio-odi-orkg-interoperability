@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this dataset, please cite the versioned export and its public dataset root."
+message: "If you use this dataset, please cite the versioned export and its public nanopublication dataset root."
 title: "DIO/ODI ORKG Interoperability Export"
 type: dataset
 authors:
@@ -11,16 +11,37 @@ version: "2.0.0"
 date-released: "2026-12-22"
 repository-code: "https://github.com/dan-beranek/dio-odi-orkg-interoperability"
 url: "https://registry.knowledgepixels.com/np/RAogKyqtOaCk8q-gKTZ2gGWC3He4Q_RgVuAWz0vJbutvs"
+license: CC-BY-4.0
 abstract: >
-  A versioned, machine-readable interoperability dataset connecting DIO/ODI
-  research outputs and related records represented in the Open Research
-  Knowledge Graph (ORKG) with external vocabulary and registry records.
-  Version 2.0.0 has a public nanopublication dataset root with 186 hasPart
-  entries: 185 component nanopublications and one resource-parent nanopublication.
+  A versioned, machine-readable interoperability dataset connecting Digital
+  Identity Optimization (DIO) and Ontology of Digital Identity (ODI) research
+  outputs represented in the Open Research Knowledge Graph (ORKG) with external
+  vocabulary and registry records. Version 2.0.0 is published as signed
+  nanopublications in the production Knowledge Pixels registry. Its dataset
+  root lists 186 hasPart items: 185 component nanopublications and one
+  resource-parent nanopublication. Five additional publication templates are
+  separately published infrastructure dependencies and are not counted in
+  hasPart. The archival release includes TriG nanopublication sources,
+  publication and preflight manifests, validation and publication evidence,
+  and a public availability/inventory audit.
 keywords:
-  - Digital Identity Optimization
-  - Ontology of Digital Identity
-  - ORKG
-  - knowledge graphs
-  - nanopublications
-  - semantic interoperability
+  - "Digital Identity Optimization"
+  - "DIO"
+  - "Ontology of Digital Identity"
+  - "ODI"
+  - "digital identity"
+  - "identity reconstruction"
+  - "knowledge graphs"
+  - "ORKG interoperability export"
+  - "Open Research Knowledge Graph (ORKG)"
+  - "nanopublication dataset"
+  - "registry interoperability"
+  - "referential continuity"
+  - "semantic coherence"
+  - "RDF"
+  - "semantic web"
+  - "linked data"
+  - "knowledge representation"
+  - "semantic interoperability"
+  - "provenance"
+  - "stable concept URIs"
