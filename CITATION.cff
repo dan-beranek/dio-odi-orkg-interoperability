@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the versioned export and its public dataset root."
+title: "DIO/ODI ORKG Interoperability Export"
+type: dataset
+authors:
+  - family-names: "Beránek"
+    given-names: "Daniel"
+    orcid: "https://orcid.org/0009-0004-0050-0264"
+    affiliation: "Independent Researcher, Brno, Czech Republic"
+version: "2.0.0"
+date-released: "2026-12-22"
+repository-code: "https://github.com/dan-beranek/dio-odi-orkg-interoperability"
+url: "https://registry.knowledgepixels.com/np/RAogKyqtOaCk8q-gKTZ2gGWC3He4Q_RgVuAWz0vJbutvs"
+abstract: >
+  A versioned, machine-readable interoperability dataset connecting DIO/ODI
+  research outputs and related records represented in the Open Research
+  Knowledge Graph (ORKG) with external vocabulary and registry records.
+  Version 2.0.0 has a public nanopublication dataset root with 186 hasPart
+  entries: 185 component nanopublications and one resource-parent nanopublication.
+keywords:
+  - Digital Identity Optimization
+  - Ontology of Digital Identity
+  - ORKG
+  - knowledge graphs
+  - nanopublications
+  - semantic interoperability
